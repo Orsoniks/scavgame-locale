@@ -186,6 +186,7 @@ export async function diff(targetVersion, targetLocale, detailLevel)
 
 // Matches stuff like <color> and \n
 const formatElementRegex = /(?:<\/?[^>]*>|\n)/gm;
+const endPunctuationRegex = /[.,?!;:/\"\'¿¡«»]*$/;
 
 export function getMissingFormatElements(originalText, translatedText) {
   const originalElements = [... originalText.matchAll(formatElementRegex)].map((x, i) => [x, i]);
@@ -249,6 +250,19 @@ export function getMissingFormatElements(originalText, translatedText) {
 
   if (startRefText != '' || endRefText != '')
     formatDiff += `${startRefText}=>${endRefText}`;
+
+  const doPunctuation = false;
+
+  if (doPunctuation)
+  {
+    const originalEndPunctuation = endPunctuationRegex.exec(originalText)?.[0] ?? "";
+    const translatedEndPunctuation = endPunctuationRegex.exec(translatedText)?.[0] ?? "";
+
+    if (originalEndPunctuation != translatedEndPunctuation)
+    {
+      formatDiff += ` end punctuation: [${originalEndPunctuation}] => [${translatedEndPunctuation}]`;
+    }
+  }
 
   return formatDiff;
 }
