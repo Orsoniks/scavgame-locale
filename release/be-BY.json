@@ -1,6 +1,6 @@
 {
     "name": "Беларуская",
-    "description": "Неафіцыйны беларускі <color=\"white\">пераклад наркамаўкай</color>.\nМожна змяшчаць памылкі або недакладнасці.\nІншыя мовы, таксама як і <color=\"white\">пераклад тарашкевіцай</color>, можна знайсці на рэпазыторыі лакаляў (гл. меню падзяк).\n\nАпошняе абнаўленне: 2026.11.20\nАўтары: <color=\"purple\">batya_v_khati</color>, <color=\"yellow\">kastusescoolkalinouski</color> j <color=\"white\">Another</color><color=\"red\">Red</color><color=\"blue\">Blue</color>.\n\n<i>Асаблівая дзяка ўсёй беларускай ветцы Дыскорд-серверу за падтрымку ў распрацоўцы перакладу!</i>",
+    "description": "Неафіцыйны беларускі <color=\"white\">пераклад наркамаўкай</color>.\nМожна змяшчаць памылкі або недакладнасці.\nІншыя мовы, таксама як і <color=\"white\">пераклад тарашкевіцай</color>, можна знайсці на рэпазыторыі лакаляў (гл. меню падзяк).\n\nАпошняе абнаўленне: 11.12.2026\nАўтары: <color=\"purple\">batya_v_khati</color>, <color=\"yellow\">kastusescoolkalinouski</color> j <color=\"white\">Another</color><color=\"red\">Red</color><color=\"blue\">Blue</color>.\n\n<i>Асаблівая дзяка ўсёй беларускай ветцы Дыскорд-серверу за падтрымку ў распрацоўцы перакладу!</i>",
     "version": "1.0.2",
     "main": {
         "bandage": "Dressing",
