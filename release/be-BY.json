@@ -1,6 +1,6 @@
 {
     "name": "Беларуская",
-    "description": "<color=\"white\">Неафіцыйны беларускі пераклад наркамаўкай.\n\nІншыя мовы можна знайсці на рэпазыторыі лакаляў (гл. меню падзяк).\nАпошняе абнаўленне: 12.11.2026\n\nБягучы перакладчыцкі штат:\n</color><color=#3A4492>batya_v_khati</color><color=\"white\">, </color><color=\"yellow\">kastusescoolkalinouski</color><color=\"white\"> і Another</color><color=\"red\">Red</color><color=\"blue\">Blue.</color>\n\n<i>Заўвага: можа змяшчаць памылкі або недакладнасці.</i>",
+    "description": "<color=\"white\">Паўафіцыйны беларускі пераклад наркамаўкай.\n\nІншыя мовы можна знайсці на рэпазыторыі лакаляў (гл. меню падзяк).\nАпошняе абнаўленне: 12.11.2026\n\nБягучы перакладчыцкі штат:\n</color><color=#3A4492>batya_v_khati</color><color=\"white\">, </color><color=\"yellow\">kastusescoolkalinouski</color><color=\"white\"> і Another</color><color=\"red\">Red</color><color=\"blue\">Blue.</color>\n\n<i>Заўвага: можа змяшчаць памылкі або недакладнасці.</i>",
     "version": "1.0.2",
     "main": {
         "bandage": "Павязка",
