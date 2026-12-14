@@ -1,4 +1,4 @@
-Community localization of the game "*Casualties: Unknown*" by [Orsoniks](https://github.com/Orsoniks).
+Community localization of the game ["*Casualties: Unknown*"](https://store.steampowered.com/app/4576490/Casualties_Unknown/) by [Orsoniks](https://github.com/Orsoniks).
 
 ## Installing new locales
 
