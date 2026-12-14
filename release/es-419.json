@@ -1,6 +1,6 @@
 {
     "name": "Español (Latinoamérica)",
-    "description": "La versión traducida del juego al idioma español creado por la comunidad. Puedes encontrar más traducciones en el repositorio local (Véase el menú de créditos). ¡Estas traducciones no han sido revisadas meticulosamente y podrían ser inexactas o estar desactualizadas! La traducción fue realizada gracias a: <color=\"red\">Zilat,</color> <color=\"orange\">ItsVoidSK,</color> <color=\"yellow\">Derkala,</color> <color=#bbff54>IzaCarlos,</color> <color=#00ffff>Zorpolar,</color> <color=\"blue\">LeonixMG y</color> <color=\"purple\">JuanMC45.</color>\n\nÚltima actualización:<color=\"white\"> 21 de Noviembre del 2026.</color>",
+    "description": "La versión traducida del juego al idioma español creado por la comunidad. Puedes encontrar más traducciones en el repositorio local (Véase el menú de créditos). ¡Estas traducciones no han sido revisadas meticulosamente y podrían ser inexactas o estar desactualizadas! La traducción fue realizada gracias a: <color=\"red\">Zilat,</color> <color=\"orange\">ItsVoidSK,</color> <color=\"yellow\">Derkala,</color> <color=#bbff54>IzaCarlos,</color> <color=#00ffff>Zorpolar,</color> <color=\"blue\">LeonixMG y</color> <color=\"purple\">JuanMC45.</color>\n\nÚltima actualización:<color=\"white\"> 14 de Diciembre del 2026.</color>",
     "version": "1.1.0",
     "forceUnifont": false,
     "main": {
@@ -1554,7 +1554,7 @@
         "nextdsc": "Proceder a la selección de especie",
         "savecontinuemenu": "Continuar expedición",
         "savecontinuemenudsc": "Ver la lista de partidas guardadas para continuar.",
-        "cheatedwarning": "¡Tramposo!",
+        "cheatedwarning": "¡Trucos!",
         "savesempty": "(Nada que ver aquí)",
         "char0name": "[SAW-01] \"Experimento\"",
         "char0short": "SAW-01",
