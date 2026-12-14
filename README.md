@@ -34,7 +34,7 @@ These are all of the locales available for the [release version](https://store.s
 | [Українська (Україна)](/release/uk-UA.json) | v1.0.2 | [Vladorion737](https://github.com/vladorion737), [batya_v_khati](https://github.com/batyaVkhati), [Rulfam](https://github.com/Rulfam) |
 | [Tiếng Việt (Vietnam)](/release/vi-VN.json)| v1.1.0 | [Axioid](https://github.com/axioid), [SuffyrnTardelune](https://github.com/SuffyrnTardelune), Vee, [Daenry](https://github.com/daenry), Just Cyrus, Local Potato, Weird Cat, Jakey|
 | [简体中文 (中国)](/release/zh-CN.json) | v1.1.0 | [月曦MONXI](https://github.com/martha-mana), [影月炎YUN](https://github.com/YUN2474), [戈伦](https://github.com/ALPHA371), JiYv, 义锦, [AlCl3](https://github.com/ALOHCL), [黑藓Black_Moss](https://github.com/Black-Moss), 7.62X51mmNATOm1185lr, 楠枫灯, 一只叫芒果的CAT, 软盘, SLLLLLLLLUG, [XiaoCai](https://github.com/X1A0CA1), [Lio_FX](https://github.com/Lio-FX), [Akiras](https://github.com/AkiraStation), [Lexic](https://github.com/lex2c), [焰羽](https://github.com/yanyu220404)|
-| [Svenska (Sverige)](/release/sv-SV.json) | v1.0.2 (incomplete, ~6%) | [Landsfiskalen](https://github.com/Landsfiskal) |
+| [Svenska (Sverige)](/release/sv-SV.json) | v1.1.0 (incomplete, ~6%) | [Landsfiskalen](https://github.com/Landsfiskal) |
 
 ## Demo locales
 
