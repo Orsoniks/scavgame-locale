@@ -16,6 +16,8 @@ export const versionDb = {
     "v1.0-pre13": { path: "release/EN.json", hash: "685C44AC92D5538F2C941A5CE5D093E446E112AD73C402FD33C9638DFB43F2A9" },
     "v1.0": { path: "release/EN.json", hash: "F6F71BF7C965643432D94B8FF7290DF5954020529D63FE507238F7563FDEE193" },
     "v1.0.1": { path: "release/EN.json", hash: "DFA4A41E60094CB48698DEE4E3809E51CB4C7F08085ACD0269A4A8FAEFB101C9" },
+    "v1.0.2": { path: "release/EN.json", hash: "89DF4484392CA29F6FE22232C069CF897F22283A51EF2F7A3096593AD93E8109" },
+    "v1.1.0": { path: "release/EN.json", hash: "E0FD81D416ED2332A6F28E7B448A988A638A2251859CA6B980EB2213ABF5328D" },
 }
 
 export const versions = [...Object.keys(versionDb), "latest", "latestdemo"];
@@ -87,6 +89,9 @@ export function isCustomText(path) {
         return true;
 
     if (path == 'name')
+        return true;
+
+    if (path == 'forceUnifont')
         return true;
 
     return false;
