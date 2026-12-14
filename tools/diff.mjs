@@ -149,7 +149,12 @@ export async function diff(targetVersion, targetLocale, detailLevel)
   const incorrectKeys = [...enPaths].filter(x => shouldRemainTheSame(x, getPath(enJson, x)) && (getPath(enJson, x) != getPath(targetJson, x)));
 
   if (detailLevel >= 1) {
-    const ellipsis = (text, len) => text == null ? "<null>" : (text.length > len ? text.slice(0, len) + "..." : text).replace(/\r/g, "\\r").replace(/\n/g, "\\n");
+    const ellipsis = (text, len) => {
+      if (typeof text !== "string")
+        return `<${typeof text}> ${text}`;
+
+      return (text.length > len ? text.slice(0, len) + "..." : text).replace(/\r/g, "\\r").replace(/\n/g, "\\n")
+    };
     const details = (path, targetLength) => detailLevel >= 2 ? `${path.padEnd(targetLength, ' ')} | "${ellipsis(getPath(enJson, path), 100)}"` : path;
     const detailsTarget = (path, targetLength) => detailLevel >= 2 ? `${path.padEnd(targetLength, ' ')} | "${ellipsis(getPath(targetJson, path), 100)}"` : path;
     const detailsDiff = (path, targetLength) => detailLevel >= 2 ? `${path.padEnd(targetLength, ' ')} | "${ellipsis(getPath(enJson, path), 50)}" => "${ellipsis(getPath(targetJson, path), 50)}"` : path;
@@ -189,8 +194,8 @@ const formatElementRegex = /(?:<\/?[^>]*>|\n)/gm;
 const endPunctuationRegex = /[.,?!;:/\"\'¿¡«»]*$/;
 
 export function getMissingFormatElements(originalText, translatedText) {
-  const originalElements = [... originalText.matchAll(formatElementRegex)].map((x, i) => [x, i]);
-  const translatedElements = [... translatedText.matchAll(formatElementRegex)].map((x, i) => [x, i]);
+  const originalElements = typeof originalText === "string" ? [... originalText.matchAll(formatElementRegex)].map((x, i) => [x, i]) : [];
+  const translatedElements = typeof translatedText === "string" ? [... translatedText.matchAll(formatElementRegex)].map((x, i) => [x, i]) : [];
 
   // Setting this to false will create a more compact diff,
   // but it might miss position changes
