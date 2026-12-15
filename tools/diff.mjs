@@ -107,15 +107,12 @@ export async function diff(targetVersion, targetLocale, detailLevel)
       if (isCustomText(versionPath))
         continue; // These can have any text in them
 
-        const truePath = versionPath;
+      const truePath = versionPath;
       const original = getPath(enJsonVersion, truePath);
       const translation = getPath(targetJson, truePath);
       if (original != null)
       {
         if (original == translation) {
-          if (shouldRemainTheSame(truePath, original))
-            continue;
-
           if (!identicalKeys.includes(truePath))
             identicalKeys.push(truePath);
         }
@@ -132,11 +129,18 @@ export async function diff(targetVersion, targetLocale, detailLevel)
     if (isCustomText(matchingPath))
       continue; // These can have any text in them
 
-      const original = getPath(enJson, matchingPath);
+    const original = getPath(enJson, matchingPath);
     const translation = getPath(targetJson, matchingPath);
     const formatDiff = getMissingFormatElements(original, translation);
     if (formatDiff != "")
       keysWithFormatIssues.push([matchingPath, formatDiff]);
+
+    if (original == translation && shouldRemainTheSame(matchingPath, original))
+    {
+      const index = identicalKeys.indexOf(matchingPath);
+      if (index != -1)
+        identicalKeys.splice(index, 1);
+    }
   }
 
   const incorrectTypes = new Set([...missing]).intersection(new Set([...extra]));
@@ -145,7 +149,12 @@ export async function diff(targetVersion, targetLocale, detailLevel)
   const incorrectKeys = [...enPaths].filter(x => shouldRemainTheSame(x, getPath(enJson, x)) && (getPath(enJson, x) != getPath(targetJson, x)));
 
   if (detailLevel >= 1) {
-    const ellipsis = (text, len) => text == null ? "<null>" : (text.length > len ? text.slice(0, len) + "..." : text).replace(/\r/g, "\\r").replace(/\n/g, "\\n");
+    const ellipsis = (text, len) => {
+      if (typeof text !== "string")
+        return `<${typeof text}> ${text}`;
+
+      return (text.length > len ? text.slice(0, len) + "..." : text).replace(/\r/g, "\\r").replace(/\n/g, "\\n")
+    };
     const details = (path, targetLength) => detailLevel >= 2 ? `${path.padEnd(targetLength, ' ')} | "${ellipsis(getPath(enJson, path), 100)}"` : path;
     const detailsTarget = (path, targetLength) => detailLevel >= 2 ? `${path.padEnd(targetLength, ' ')} | "${ellipsis(getPath(targetJson, path), 100)}"` : path;
     const detailsDiff = (path, targetLength) => detailLevel >= 2 ? `${path.padEnd(targetLength, ' ')} | "${ellipsis(getPath(enJson, path), 50)}" => "${ellipsis(getPath(targetJson, path), 50)}"` : path;
@@ -182,10 +191,11 @@ export async function diff(targetVersion, targetLocale, detailLevel)
 
 // Matches stuff like <color> and \n
 const formatElementRegex = /(?:<\/?[^>]*>|\n)/gm;
+const endPunctuationRegex = /[.,?!;:/\"\'¿¡«»]*$/;
 
 export function getMissingFormatElements(originalText, translatedText) {
-  const originalElements = [... originalText.matchAll(formatElementRegex)].map((x, i) => [x, i]);
-  const translatedElements = [... translatedText.matchAll(formatElementRegex)].map((x, i) => [x, i]);
+  const originalElements = typeof originalText === "string" ? [... originalText.matchAll(formatElementRegex)].map((x, i) => [x, i]) : [];
+  const translatedElements = typeof translatedText === "string" ? [... translatedText.matchAll(formatElementRegex)].map((x, i) => [x, i]) : [];
 
   // Setting this to false will create a more compact diff,
   // but it might miss position changes
@@ -245,6 +255,19 @@ export function getMissingFormatElements(originalText, translatedText) {
 
   if (startRefText != '' || endRefText != '')
     formatDiff += `${startRefText}=>${endRefText}`;
+
+  const doPunctuation = false;
+
+  if (doPunctuation)
+  {
+    const originalEndPunctuation = endPunctuationRegex.exec(originalText)?.[0] ?? "";
+    const translatedEndPunctuation = endPunctuationRegex.exec(translatedText)?.[0] ?? "";
+
+    if (originalEndPunctuation != translatedEndPunctuation)
+    {
+      formatDiff += ` end punctuation: [${originalEndPunctuation}] => [${translatedEndPunctuation}]`;
+    }
+  }
 
   return formatDiff;
 }
