@@ -150,6 +150,9 @@ export async function diff(targetVersion, targetLocale, detailLevel)
 
   if (detailLevel >= 1) {
     const ellipsis = (text, len) => {
+      if (text == null)
+        return "<none>";
+
       if (typeof text !== "string")
         return `<${typeof text}> ${text}`;
 

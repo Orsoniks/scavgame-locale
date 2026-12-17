@@ -73,6 +73,9 @@ export function shouldRemainTheSame(path, origText) {
     if (origText == '<spoiler>')
         return true;
 
+    if (path == "other.char0short" || path == "other.char1short" || path == "other.char2short")
+        return true; // Usually these remain intact between locales
+
     if (path == 'version')
         return true; // If present, it should be identical to EN.json's field
 
