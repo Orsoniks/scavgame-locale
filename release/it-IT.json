@@ -1916,8 +1916,8 @@
         "craftanytool": "Qualsiasi strumento che sia",
         "craftexample": ", come <color=#AAAAAA><><color=#666666>",
         "craftanyliquid": "Qualsiasi liquido che sia",
-        "craftitemquality": "- <2> a quantità <1> quantità",
-        "craftliquidquality": "- <2> a quantità <1>",
+        "craftitemquality": "- <2> (<1>)",
+        "craftliquidquality": "- <2> (<1>)",
         "craftcondition": "- ><>% della sua condizione",
         "craftml": "- <>mL",
         "craftinfocondition": "Condizione: ",
@@ -2359,7 +2359,7 @@
         "tutcraft1": "Benvenuti al Corso di Artigianato. Oggi, esamineremo in dettaglio tutte le procedure su come procurarsi ogni oggetto di cui avrai bisogno.",
         "tutcraft2": "Quasi tutto ciò che ti circonda rappresenta una potenziale risorsa e mai spazzatura.",
         "tutcraft3": "Puoi ricavare metallo da qualsiasi rottame metallico e da trappole, legno da strutture di legno, fogliame da piante, ecc.",
-        "tutcraft4": "Il tuo obiettivo sarà quello di creare un determinato oggetto utilizzando le risorse a te fornite.",
+        "tutcraft4": "Il tuo obiettivo sarà quello di creare un determinato oggetto usando le risorse a te fornite.",
         "tutcraft5": "Supporremo che tu conosca già le principali basi della creazione di oggetti. Quindi, crea una borsa di fogliame usando i seguenti materiali. Usa il pulsante di reset se sbagli qualcosa.",
         "tutcraft6": "Siamo ai primi passi. Ottimo lavoro. Farti un contenitore in cui mettere roba dovrebbe essere sempre il tuo primo obiettivo.",
         "tutcraft6a": "Per scopi organizzativi, potrai etichettare gli oggetti. Premi [N] sulla borsa che hai creato, e colorala di verde (il terzo campione da sinistra).",
@@ -4020,7 +4020,7 @@
             "traderhagglefail": [
                 "Non mi sembri tanto convincente.",
                 "...No, grazie.",
-                "Nuh uh.",
+                "Nada.",
                 "Non mi interessa.",
                 "Cosa? Perché dovrei farlo..?",
                 "Meeehhh... Un'altra volta.",
@@ -5913,7 +5913,7 @@
                 "Grrrrr!!!",
                 "Nnhhrrhuhhh! No!!!",
                 "Du-ne!!! Aiu-to!!",
-                "W...wh-y...",
+                "P...per-ché...",
                 "D...dnnrhh...Nhhhh...",
                 "Rrrnn...Hhhh...Du-ne....muore...?",
                 "Lu-ce....arr-iva...",
@@ -6918,7 +6918,7 @@
             "Le stelle ti osservano.",
             "Dietro di te.",
             "Questo posto è più interessante di quanto tu possa comprendere.",
-            "I tuoi supervisori non te la dicono giusta."
+            "I tuoi supervisori non te la raccontano giusta."
         ],
         "dying": [
             "Mi ha fatto male solo a guardare.",
