@@ -1,6 +1,6 @@
 {
     "name": "Italiano",
-    "description": "<color=\"green\">████████████████████████</color><color=\"white\">████████████████████████</color><color=\"red\">████████████████████████</color>\nTraduzione <color=\"red\">non</color> ufficiale, offerta dalla community italiana del gioco.\n\n\n<i>-----------------------------a cura di:------------------------------</i>\n\n<color=\"yellow\">leosenses; Volpex69; Maurizuc; LvKA95-Luca; WORPS; thecyberjoke </color>\n\n<i>--------------------------tramite GitHub---------------------------</i>\n\n\n<i>---------------------------con l'aiuto di:---------------------------</i>\n\n<color=\"yellow\">genericbonk; mascherteo; chaosussy; LorgamerPizza; the.real.fraz; jacoproita</color>\n\n------------------------------------------------------------------------\n\n\n<color=\"white\"><i>Questo file di traduzione non è soggetto a controlli di qualità e potrebbe risultare incorretto o non aggiornato.\n</color><color=\"red\">Ultima revisione: 24/12/2026</i></color>\n<color=\"green\">████████████████████████</color><color=\"white\">████████████████████████</color><color=\"red\">████████████████████████</color>",
+    "description": "<color=\"green\">████████████████████████</color><color=\"white\">████████████████████████</color><color=\"red\">████████████████████████</color>\nTraduzione <color=\"red\">non</color> ufficiale, offerta dalla community italiana del gioco.\n\n\n<i>-----------------------------a cura di:------------------------------</i>\n\n<color=\"yellow\">leosenses; Volpex69; Maurizuc; LvKA95-Luca; WORPS; thecyberjoke </color>\n\n<i>--------------------------tramite GitHub---------------------------</i>\n\n\n<i>---------------------------con l'aiuto di:---------------------------</i>\n\n<color=\"yellow\">genericbonk; mascherteo; chaosussy; LorgamerPizza; the.real.fraz; jacoproita</color>\n\n------------------------------------------------------------------------\n\n\n<color=\"white\"><i>Questo file di traduzione non è soggetto a controlli di qualità e potrebbe risultare incorretto o non aggiornato.\n</color><color=\"red\">Ultima revisione: 25/12/2026</i></color>\n<color=\"green\">████████████████████████</color><color=\"white\">████████████████████████</color><color=\"red\">████████████████████████</color>",
     "version": "1.1.0",
     "forceUnifont": false,
     "main": {
@@ -844,7 +844,7 @@
         "oilpipe": "Scarico",
         "oilpipedsc": "Una tubatura arrugginita da cui esce del catrame scuro. Non hai intenzione di guardarci dentro... Potrebbe allagare la zona datogli abbastanza tempo.",
         "pop": "Pop",
-        "popdsc": "Una pianta lunga dal color viola opaco, con un grosso bulbo semi-transparente che spunta dalla sua estremità.",
+        "popdsc": "Una pianta lunga dal color viola opaco, con un grosso bulbo semi-trasparente che cresce dalla sua estremità.",
         "mushroomdropper": "Scappifungo",
         "mushroomdropperdsc": "Un micete che rilascia il suo cappello per spargere le proprie spore su eventuali passanti sfortunati.",
         "mushroomdropperpayload": "Cappello di scappifungo",
@@ -856,7 +856,7 @@
         "skullcrusher": "Spaccateschi",
         "skullcrusherdsc": "Potrebbe arrecarti un leggero mal di testa.",
         "gunmine": "Pistomina",
-        "gunminedsc": "Colloquiamente chiamato il \"Scoppia dita\".",
+        "gunminedsc": "Colloquialmente chiamato lo \"Scoppia dita\".",
         "sawblade": "Lama di sega",
         "sawbladedsc": "Fa tornare in mente ricordi terrificanti.",
         "LoreNote": "Annotazione scritta",
@@ -873,8 +873,8 @@
         "guarddsc": "Uno dei camici blu.",
         "terminal": "Terminale",
         "terminaldsc": "Un vecchio computer con un terminale.",
-        "macrofleshrebuilder": "Macro rigenera-carne",
-        "macrofleshrebuilderdsc": "Una specie di dispositivo chirurgico sofisticato. Potresti capire come operarlo."
+        "macrofleshrebuilder": "Maxi rigenera-carne",
+        "macrofleshrebuilderdsc": "Una specie di dispositivo chirurgico sofisticato. Potresti capire come usarlo."
     },
     "moodles": {
         "braindamage4": "Comatoso",
@@ -1114,8 +1114,8 @@
         "infected1dsc": "La zona d'infezione è calda e gonfia. Trova qualcosa che possa repellere corpi estranei.",
         "infected2dsc": "La zona d'infezione perde del pus scuro, e si sta gonfiando sempre di più. Trova un antisettico.",
         "infected3dsc": "L'infezione si sta diffondendo nel resto dell'arto. È probabile che degeneri in una sepsi. Trova urgentemente un antisettico.",
-        "infected4dsc": "L'infezione si sta diffondendo nel resto del corpo, e l'arto inizialmente infetto sta cominciando ad andare in necrosi. Devi amputarlo. La sepsi è dietro l'angolo.",
-        "sepsis1dsc": "Una vasta infezione sta confondendo il tuo sistema immunitario. Hai la febbre, bassa pressione sanguigna e capogiri. È necessario trattamento per ogni arto infetto.",
+        "infected4dsc": "L'infezione si sta diffondendo nel resto del corpo, e l'arto inizialmente infetto sta cominciando ad andare in necrosi. Devi amputarlo. Sepsi imminente.",
+        "sepsis1dsc": "Una vasta infezione sta appanicando il tuo sistema immunitario. Hai la febbre, bassa pressione sanguigna e capogiri. Tratta qualsiasi arto sia infetto.",
         "sepsis2dsc": "Pressione sanguigna ridotta, sei stordito e hai la febbre alta. Segni di disfunzione d'organo. Possibile scatenamento di uno shock settico.",
         "sepsis3dsc": "<i>Poichè non potevi fermarti per la Morte, la Morte si è gentilmente fermata per te.</i> Collasso circolatorio imminente.",
         "concussiondsc": "Reso inconsciente dalla scarsa vitalità della testa. Ti risveglierai una volta che il tuo capo sarà guarito.",
@@ -1710,7 +1710,7 @@
         "pausegiveup": "Arrenditi",
         "pausegiveup2": "Sei sicuro?",
         "pausegiveup3": "Sei DAVVERO sicuro?",
-        "pausegiveup4": "Sei così tanto disperato?",
+        "pausegiveup4": "Sei così disperato da voler morire?",
         "pausegiveup5": "ORDIGNO ESPLOSIVO INTRACRANICO ATTIVATO",
         "pausegiveup5dsc": "La tua materia cerebrale sta per diventare un tutt'uno con le circostanze.",
         "pausegiveupdsc": "Abbandona questa vita",
@@ -1720,7 +1720,7 @@
         "resettodefault": "Reimposta predefinite",
         "tabvideo": "Video",
         "tabaudio": "Audio",
-        "tabgame": "Preferenze",
+        "tabgame": "Gioco",
         "tabinput": "Controlli",
         "tablanguage": "Lingua",
         "gamesetreswidth": "Risoluzione in larghezza",
@@ -6286,7 +6286,7 @@
                 "Item3": "milky"
             },
             {
-                "Item1": "non volevo farlo. aveva un drenante per il torace. che cosa dovevo fare? annegare nel mio stesso sangue? tutto quello che avevo era un candelotto di dinamite… se solo fossi a casa, anche solo per ascoltare la radio di formazione, darei di tutto. non è colpa mia. non è colpa mia.",
+                "Item1": "non volevo farlo. aveva un drenante per il torace. che cosa dovevo fare? annegare nel mio stesso sangue? tutto quello che avevo era un candelotto di dinamite... se solo fossi a casa, anche solo per ascoltare la radio di formazione, darei di tutto. non è colpa mia. non è colpa mia.",
                 "Item2": "",
                 "Item3": "experiment"
             },
@@ -6301,7 +6301,7 @@
                 "Item3": "dune"
             },
             {
-                "Item1": "abbracciare gli altri mi rende felice… ma alcuni sopravvissuti rifiutano gli abbracci, però credo che in qualche maniera si possano tranquillizzare. e poi, dormire accanto a loro è decisamente molto meglio che dormire in un pavimento freddo e desolato.",
+                "Item1": "abbracciare gli altri mi rende più felice... ma alcuni sopravvissuti rifiutano gli abbracci, però credo che in qualche maniera si possano tranquillizzare. e poi, dormire accanto a loro è decisamente molto meglio che dormire in un pavimento freddo e desolato.",
                 "Item2": "",
                 "Item3": "experiment"
             },
@@ -6311,12 +6311,12 @@
                 "Item3": "milky"
             },
             {
-                "Item1": "ho trovato una specie di… dispositivo che spara. mi ha spaventato a morte… e ha distrutto qualsiasi trappola fosse di fronte a me. non sono abituato a usare questo aggeggio.",
+                "Item1": "ho trovato una specie di... dispositivo che spara. mi ha spaventato a morte... e ha distrutto qualsiasi trappola fosse di fronte a me. non sono abituato a usare questo aggeggio.",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "tutti continuano a scacciarmi dalle loro navicelle. mi riconoscono… da quello che è successo lassù. non avrei mai dovuto agire in quella maniera. è terribile.",
+                "Item1": "tutti continuano a scacciarmi dalle loro navicelle. mi riconoscono... da quello che è successo lassù. non avrei mai dovuto agire in quella maniera. è terribile.",
                 "Item2": "",
                 "Item3": "experiment"
             },
@@ -6326,12 +6326,12 @@
                 "Item3": "experiment"
             },
             {
-                "Item1": "oggi ho trovato delle strane lattine con l'etichetta strappata. non riuscivo a capire cosa fosse e il liquido al loro interno era troppo denso per poterlo versare, ma riempie davvero tanto, è come se avessi appena mangiato una deliziosa bistecca… sto per bere la prossima lattina, le adoro!\n(Nella parte inferiore del foglio sembra che dei frammenti neri ci siano stati espulsi sopra forzatamente)",
+                "Item1": "oggi ho trovato delle strane lattine con l'etichetta strappata. non riuscivo a capire cosa fosse e il liquido al loro interno era troppo denso per poterlo versare, ma riempie davvero tanto, è come se avessi appena mangiato una deliziosa bistecca... sto per bere la prossima lattina, le adoro!\n(Nella parte inferiore del foglio sembra che dei frammenti neri ci siano stati espulsi sopra forzatamente)",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "potrebbe essere una cosa strana da dire ma mi sono fatto una ragione di tutta questa situazione. di recente ho provato a prendermi cura di me stesso il più che posso e a consolare tutti quelli che ho incontrato quaggiù. e mi fa sentire… soddisfatto? nonostante mi sia fatto spesso male sono riuscito a gestire il tutto senza sentirmi giù. \nproverò a proseguire per quanto mi è possibile, e anche se probabilmente non ce la farò, so bene che ho fatto del mio meglio e ho aiutato quanti più altri ho potuto. d'altronde è tutto ciò che ognuno di noi può fare.\nse stai leggendo questo, non arrenderti, okay?",
+                "Item1": "potrebbe essere una cosa strana da dire ma mi sono fatto una ragione di tutta questa situazione. di recente ho provato a prendermi cura di me stesso il più che posso e a consolare tutti quelli che ho incontrato quaggiù. e mi fa sentire... soddisfatto? nonostante mi sia fatto spesso male sono riuscito a gestire il tutto senza sentirmi giù. \nproverò a proseguire per quanto mi è possibile, e anche se probabilmente non ce la farò, so bene che ho fatto del mio meglio e ho aiutato quanti più altri ho potuto. d'altronde è tutto ciò che ognuno di noi può fare.\nse stai leggendo questo, non arrenderti, okay?",
                 "Item2": "",
                 "Item3": "experiment"
             },
@@ -6346,12 +6346,12 @@
                 "Item3": "experiment"
             },
             {
-                "Item1": "gli scienziati possono davvero vedermi da qui? hanno sempre voluto che io dicessi ad alta voce tutto quello che pensavo, ma qui, parlo solo con me stesso. suppongo che io abbia la libertà di smettere di farlo, ma… è terapeutico. se non lo faccio, allora queste note lo faranno per me.",
+                "Item1": "gli scienziati possono davvero vedermi da qui? hanno sempre voluto che io dicessi ad alta voce tutto quello che pensavo, ma qui, parlo solo con me stesso. suppongo che io abbia la libertà di smettere di farlo, ma... è terapeutico. se non lo faccio, allora queste note lo faranno per me.",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "non mi ero reso conto di quanto fosse peggiorata la situazione fino a quando non ho provato a scavare di nuovo e i miei artigli hanno semplicemente… raschiato e basta. non c'era più quella grinta di prima. per tutto questo tempo ho scavato ininterrottamente la roccia con i miei artigli senza neanche pensarci. mi sono sentito nudo. a quanto pare la carne non è fatta per sostituire gli attrezzi.\n<>\ncontinuavo a pensare che mi servisse un piccone per fare tutto. ma poi ho scoperto che il mio machete funziona abbastanza bene per le cose più leggere. terra, piante, ci fa un bel taglio netto. e risparmia alle mani un sacco di dolore.\n<>\nho trovato un flacone etichettato potenzia-cheratina. quindi hanno da sempre previsto che le nostre parti si sarebbero rotte. allora ne ho bevuto un sorso. e dopo un po' i vecchi strati degli artigli hanno cominciato a sfaldarsi e a staccarsi come il pelo. e sotto, al tatto sembravano più affilati. più forti. era stranamente soddisfacente osservare le parti consumate mentre si staccavano da sole. mi piace come i miei artigli mi permettono di fare più presa con le pareti\n<>\nricordo quei umani. avevano tutti delle unghie su ogni dito. proprio tutti. non c'era nessuno che aveva degli artigli. sembrava così sbagliato da vicino. erano soffici. smussate. è pazzesco come siano riusciti a fare qualsiasi cosa con delle mani del genere.\n<>\nprima pensavo che li rendessero deboli.\n<>\nadesso mi chiedo se fosse proprio quello il punto.",
+                "Item1": "non mi ero reso conto di quanto fosse peggiorata la situazione fino a quando non ho provato a scavare di nuovo e i miei artigli hanno semplicemente... raschiato e basta. non c'era più quella grinta di prima. per tutto questo tempo ho scavato ininterrottamente la roccia con i miei artigli senza neanche pensarci. mi sono sentito nudo. a quanto pare la carne non è fatta per sostituire gli attrezzi.\n<>\ncontinuavo a pensare che mi servisse un piccone per fare tutto. ma poi ho scoperto che il mio machete funziona abbastanza bene per le cose più leggere. terra, piante, ci fa un bel taglio netto. e risparmia alle mani un sacco di dolore.\n<>\nho trovato un flacone etichettato potenzia-cheratina. quindi hanno da sempre previsto che le nostre parti si sarebbero rotte. allora ne ho bevuto un sorso. e dopo un po' i vecchi strati degli artigli hanno cominciato a sfaldarsi e a staccarsi come il pelo. e sotto, al tatto sembravano più affilati. più forti. era stranamente soddisfacente osservare le parti consumate mentre si staccavano da sole. mi piace come i miei artigli mi permettono di fare più presa con le pareti\n<>\nricordo quei umani. avevano tutti delle unghie su ogni dito. proprio tutti. non c'era nessuno che aveva degli artigli. sembrava così sbagliato da vicino. erano soffici. smussate. è pazzesco come siano riusciti a fare qualsiasi cosa con delle mani del genere.\n<>\nprima pensavo che li rendessero deboli.\n<>\nadesso mi chiedo se fosse proprio quello il punto.",
                 "Item2": "",
                 "Item3": "experiment"
             },
@@ -6366,7 +6366,7 @@
                 "Item3": "milky"
             },
             {
-                "Item1": "(Il foglio è tutto appallottolato e schiacciato, come se fosse stato destinato a essere buttato via.)\n<>\nil mio amico… credo che il mio amico si sia ucciso. dopo un'altra brutta caduta ho provato a sistemargli le gambe ma ha continuato a rimproverarmi. ha continuato a scacciarmi via come se fossi una mosca. dicendomi di lasciarlo da solo. io non capivo. ero andato via per prendere un po' di piante da queste parti per provare a bendarlo ma… quando sono tornato aveva un'altra ferita. un'altra ferita nel braccio. ancora ricordo che aspetto avesse, era davvero brutto, praticamente fatto a brandelli. ho provato a usare le piante che avevo trovato per coprire quella nuova ferita ma continuava ad allontanarmi. i suoi occhi erano… sembravano proprio… vuoti. gli ho detto di smetterla e di farsi aiutare da me fino a quando non ha semplicemente… smesso. ricordo di aver visto il suo corpo rilassarsi, e credo che quello fosse il momento in cui ha smesso di respirare. non riesco a togliermi quella visione dalla testa…\n<>\nho… ho per caso fatto qualcosa di sbagliato? giuro che non l'ho fatto… ma che cosa ho sbagliato? perché l'ha fatto? io… non ho fatto niente. non capisco, non voglio morire… io non… io…\n<>\n...\n<>\nahah...\n<>\nsi è davvero soli qui.\n<>\n(Noti delle lievi gocce di lacrime e di sangue essiccato sparse tra le pieghe del foglio stropicciato.)",
+                "Item1": "(Il foglio è tutto appallottolato e schiacciato, come se fosse stato destinato a essere buttato via.)\n<>\nil mio amico... credo che il mio amico si sia ucciso. dopo un'altra brutta caduta ho provato a sistemargli le gambe ma ha continuato a rimproverarmi. ha continuato a scacciarmi via come se fossi una mosca. dicendomi di lasciarlo da solo. io non capivo. ero andato via per prendere un po' di piante da queste parti per provare a bendarlo ma... quando sono tornato aveva un'altra ferita. un'altra ferita nel braccio. ancora ricordo che aspetto avesse, era davvero brutto, praticamente fatto a brandelli. ho provato a usare le piante che avevo trovato per coprire quella nuova ferita ma continuava ad allontanarmi. i suoi occhi erano... sembravano proprio... vuoti. gli ho detto di smetterla e di farsi aiutare da me fino a quando non ha semplicemente... smesso. ricordo di aver visto il suo corpo rilassarsi, e credo che quello fosse il momento in cui ha smesso di respirare. non riesco a togliermi quella visione dalla testa...\n<>\nho... ho per caso fatto qualcosa di sbagliato? giuro che non l'ho fatto... ma che cosa ho sbagliato? perché l'ha fatto? io... non ho fatto niente. non capisco, non voglio morire... io non... io...\n<>\n...\n<>\nahah...\n<>\nsi è davvero soli qui.\n<>\n(Noti delle lievi gocce di lacrime e di sangue essiccato sparse tra le pieghe del foglio stropicciato.)",
                 "Item2": "",
                 "Item3": "experiment"
             },
@@ -6378,7 +6378,7 @@
         ],
         [
             {
-                "Item1": "ugh, sto posto fa schifo. continuo a essere morso da ragni a caso che non riesco a vedere in tempo. credo siano velenosi, dato che mi lasciano delle schifosissime ferite infette nel corpo… però i frutti di lumipianta sembrano aiutare riguardo quelle",
+                "Item1": "ugh, sto posto fa schifo. continuo a essere morso da ragni a caso che non riesco a vedere in tempo. credo siano velenosi, dato che mi lasciano delle schifosissime ferite infette nel corpo... però i frutti di lumipianta sembrano aiutare riguardo quelle",
                 "Item2": "Sprites/noteDrawings/spider",
                 "Item3": "experiment"
             },
@@ -6450,7 +6450,7 @@
                 "Item3": ""
             },
             {
-                "Item1": "stavo per annegare proprio qualche momento fa. non ho mai nuotato prima d'ora, ed è veramente faticoso. è difficile restare a galla quando sono stanco. immagino che sprofondare debba essere molto doloroso… fate attenzione.",
+                "Item1": "stavo per annegare proprio qualche momento fa. non ho mai nuotato prima d'ora, ed è veramente faticoso. è difficile restare a galla quando sono stanco. immagino che sprofondare debba essere molto doloroso... fate attenzione.",
                 "Item2": "Sprites/noteDrawings/drown",
                 "Item3": "experiment"
             },
@@ -6487,7 +6487,7 @@
         ],
         [
             {
-                "Item1": "ugh. its so hot in here. really need to space out my movements and be careful as to not fall numb from the heat. ive found that taking dives in the water pools here helps... maybe even the brown ones if desperate.",
+                "Item1": "ugh. fa un caldo assurdo qui. dovrei davvero rallentare i miei movimenti per stare attento a non collassare dal calore. ho visto che farsi dei bagni in queste pozze d acqua aiuta... e magari anche in quelle marroni se sono proprio disperato.",
                 "Item2": "",
                 "Item3": "experiment"
             },
@@ -6517,12 +6517,12 @@
                 "Item3": "dune"
             },
             {
-                "Item1": "tons of bushes around this place, though i cant say ive seen any that are alive. i think theyre pretty useful for making ropes and cushioning falls, but they also tend to hide traps...",
+                "Item1": "ci sono un sacco di cespugli qui, ma non so dire per certo di averne visti di vivi. credo siano abbastanza utili per fare corde e attutire le cadute, ma di solito ci stanno dentro delle trappole nascoste....",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "its so hot down here. i feel like i am just rushing from lifepod to lifepod. i don't even want to open the drop capsules, those heat me up too. yet my dune friend stimpy seems to not mind too much. are they just not complaining, or is all that skin cooling them down?",
+                "Item1": "fa un caldo tremendo quaggiù. è come se stessi correndo da navicella a navicella. neanche vorrei avvicinarmi verso quelle capsule di rifornimenti, emanano un calore che già non sopporto. ma il mio amico dune stimpy sembra non avere problemi al riguardo. sarà lui che non si lamenta, o tutta quella pelle che lo raffredda?",
                 "Item2": "",
                 "Item3": "experiment"
             },
@@ -6532,7 +6532,7 @@
                 "Item3": "experiment"
             },
             {
-                "Item1": "i hear ringing.. my head hurts so, so much, i heard a loud beeping sound as i descended down a bit and then there was that loud banging sound     i dont know where it came from . i can't see that much further but there is something very dangerous in these caves, be careful with big open spaces",
+                "Item1": "sento fischiare.. mi fa male, malissimo la testa, ho sentito un forte e continuo bip mentre stavo scendendo giù e dopo cè stato un botto assordante     non so da dove è venuto fuori . non riesco a vedere tanto lontano ma cè qualcosa di veramente pericoloso in queste caverne, fate attenzione ai posti grandi e aperti",
                 "Item2": "",
                 "Item3": "experiment"
             }
@@ -6559,17 +6559,17 @@
                 "Item3": "milky"
             },
             {
-                "Item1": "drinkable water here is really scarce, and i dont think that tar-looking stuff is safe. some of the vegetation here has enough water content to be crushed into a juice, although the taste isnt very pleasant. it beats being thirsty though",
+                "Item1": "lacqua potabile qui è davvero scarsa, e non credo che quella roba tipo catrame sia sicura. alcune delle vegetazioni qui hanno abbastanza contenuto dacqua per poter essere strizzate in un succo, anche se il sapore non è proprio uno dei migliori. ma almeno sconfigge la sete",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "i steped in another one of theose damned coils again today, it was hidden in a bush, I noticed it too late to pull back.\n<>\nit was horrible, like i was being cooked from the inside, even after the initial shock. cold drinks seem to help though, i had to drink most of my rationed milk, and some apple juice, not sure if my brain would have survived without it. evrything is still spinning, could barely even make it back to my pod.",
+                "Item1": "oggi ho dinuovo calpestato un altra di quelle dannate bobbine, era nascosta in un cespuglio, era troppo tardi per evitarla.\n<>\ne stato orribbile, come se mi stessi cucinando dallinterno, anche dopo lo shok iniziale. le bevande fredde sembrano aiutare però, ho dovuto bere maggiorparte del mio latte razionato, e un po di succo di mele, non so se il mio cervello ne sarebbe sopravvissuto senza. gira ancoratutto, a malappena sono riuscito a ritornare nella mia navicella.",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "I do not have any water left in my bottle in this desert. I was very dirty and thirsty. I stepped in a puddle I found to drink it and take a bath, then all the dirt made it cloudy. I couldnt drink it anymore. I should have tossed my bottle in. I need water...",
+                "Item1": "Non mi rimane più acqua dentro la mia bottiglia in questo deserto. Ero molto sporco e assetato. Ho trovato una pozzanghera per bere e farmi un bagno, ma poi tutta la sporcizia l'ha resa torbida. Non potevo berla più. Avrei dovuto lanciarci prima la bottiglia. Mi serve acqua...",
                 "Item2": "Sprites/noteDrawings/waterbottle",
                 "Item3": "experiment"
             }
@@ -6586,12 +6586,12 @@
                 "Item3": "dune"
             },
             {
-                "Item1": "i... i felt myself dying. it was all so sudden, there was blood everywhere and i couldnt keep my eyes open. i was scared... but i didnt want to give up. i found so many cool things in this place and i feel like ive made so much progress in this mission. im not gonna stop here. i will make it through all of this shit. i will see my friends again.",
+                "Item1": "mi... mi sono sentito morire. è stato così improvviso, c'era sangue dappertutto e non riuscivo a tenere gli occhi aperti. ero spaventato... ma non ho voluto arrendermi. ho trovato un sacco di cose interessanti in questo posto e mi sento di aver fatto tantissimi progressi in questa missione. non mi fermerò qui. io riuscirò ad andare oltre tutta questa merda. rivedrò di nuovo i miei amici.",
                 "Item2": "Sprites/noteDrawings/laststand",
                 "Item3": "experiment"
             },
             {
-                "Item1": "i didnt think that monster would find me again, but it did. it knew my face, my mistakes... but not my rifle. when it finally burst open, i saw that pickaxe. i saw the etching i scratched into it, the same as the etching they scratched into my pickaxe. i saw the chip from when they tried to dig up some titanium to gift me. and then, suddenly, i saw it happening again. the smell of grating steel. the tremours of the ground. the sound of dismembering flesh. the taste of sweat and blood, as i tried to run, dropping the food i was bringing back to the pod-\n<>\nam i supposed to feel at ease now? or am i just bargaining for peace, to be broken when another finds me?",
+                "Item1": "non pensavo che quel mostro mi potesse trovare di nuovo, ma l'ha fatto. conosceva la mia faccia, i miei sbagli... ma non il mio fucile. quando finalmente si è spalancato, ho visto quel piccone. ho visto l'incisione che gli ho graffiato su. la stessa incisione che hanno graffiato nel mio piccone. ho visto il chip da quando hanno provato a scavare del titanio da regalarmi. e poi, improvvisamente, l'ho visto accadere di nuovo. l'odore dell'irritante acciaio. le scosse del suolo. il suono dello smembramento della carne. il sapore del sudore e del sangue, e mentre provavo a correre, facendo cadere il cibo che stavo portando nella navic-\n<>\ndovrei sentirmi meglio adesso? o sto solo negoziando per la pace, che si romperà non appena qualcun altro mi troverà? ",
                 "Item2": "Sprites/noteDrawings/thornback",
                 "Item3": "experiment"
             },
@@ -6603,7 +6603,7 @@
         ],
         [
             {
-                "Item1": "way too cold in here. have to try my best to not get wet at all, or ill be in big trouble. lucky us, there are a lot of those weird sporey plants that give off some heat, along with those weird machines. run between those when possible, i guess. better not get stuck in the freezing cold.",
+                "Item1": "fa troppo freddo qui. devo cercare di fare assolutamente del mio meglio nel non bagnarmi, o saranno guai seri per me. fortunatamente per noi, ci sono un sacco di quelle piante strane sporose che emanano calore, assieme a quegli strani macchinari. cercate solo di correrci davanti quando possibile, presumo. meglio non rimanere bloccati nel freddo ghiacciante.",
                 "Item2": "Sprites/noteDrawings/xaloris",
                 "Item3": "experiment"
             },
@@ -6613,7 +6613,7 @@
                 "Item3": "dune"
             },
             {
-                "Item1": "its cold down here, i keep having to duck into lifepods to warm up… although sometimes theres these little humming stoves that i can stop by for warmth, i just need to be careful not to touch them for too long, they make me feel sick. just enough to warm up and then keep going. if i were you id play it safe and look out for anything digging towards me when im resting. i can hear stuff tunneling around me.",
+                "Item1": "fa un freddo assurdo qui, continuo ad avere il bisogno di gettarmi dentro le navicelle per scaldarmi... anche se a volte ci sono questi piccoli forni che ronzano e in cui posso fermarmi un momento per un pò di calore, devo solo stare attento a non toccarle troppo a lungo, mi fanno stare male. tanto dovrei solo scaldarmi quanto basta e poi andare avanti. fossi in voi la giocherei sul sicuro e starei attento a qualsiasi cosa sento che stia scavando verso di me mentre riposo. io riesco a sentire roba che scava attorno a me.",
                 "Item2": "",
                 "Item3": "experiment"
             }
@@ -6625,7 +6625,7 @@
                 "Item3": "milky"
             },
             {
-                "Item1": "found some weird bouncey things. they sent me flying... but i could keep my feet pointed down. its pretty fun. maybe could be useful sometimes, too. kind of dangerous maybe, but what isnt down here.",
+                "Item1": "ho trovato delle strane robe rimbalzanti. mi facevano volare... ma riuscivo a tenere i piedi puntati verso il basso. è molto divertente. e magari potrebbe anche essere utile, in caso. forse sarà pericoloso, ma alla fine cosa non cè quaggiù.",
                 "Item2": "",
                 "Item3": "experiment"
             },
@@ -6637,97 +6637,97 @@
         ],
         [
             {
-                "Item1": "every single one of these growths here seems like it has some kind of effect... i dont know what exactly. its unpredictable. but there are patterns to it. some are safe, some arent, some are helpful. i'll try to write things down as i figure it out...",
+                "Item1": "ognuna di queste masse che crescono qui sembrano possedere una specie di effetto... non so esattamente quale. è imprevedibile. ma cè uno schema dietro. alcune sono sicure, altre non lo sono, mentre altre sono utili. proverò a prenderne nota mentre comprendo meglio...",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "..ugh. okay. the yellow ones HURT. feels kind of similar to the coils i found a few hours back... they usually have some kind of weird zappy field around them... don't touch them. its not good. for your body, at least. i noticed it did somehow recharge all my batteries after touching...",
+                "Item1": "..ugh. ho capito. quelle gialle fanno MALE. la sensazione è simile a quella che danno le bobine che ho trovato qualche ora fa... di solito hanno una specie di strano campo elettrico attorno a loro... non le toccate. non fanno bene. per il vostro corpo, almeno. ho notato però che in qualche maniera hanno ricaricato tutte le batterie che possedevo dopo averle toccate...",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "this geiger counter i have goes crazy when around one of the green growths. some kind of \"radiation\", whatever that is. im pretty sure its bad for you. avoid being near those if you can.",
+                "Item1": "questo contatore geiger che ho va in tilt quando sono vicino a una di quelle masse verdi. emanano una specie di \"radiazione\", o qualsiasi cosa sia. sono abbastanza sicuro che faccia male. cercate di evitarle se potete.",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "noticed some of these are weirdly fragile. they shatter when i touch them at all. youll see they look really brittle, there's cracks all over them. weirdly enough, this seems to also appear alongside some of the other types ive seen... wonder if this is the case for all of them.",
+                "Item1": "ho notato che alcune di queste sono stranamente fragili. vanno in frantumi appena le sfioro. noterete da vicino come sembrano davvero friabili, channo crepe ovunque. per qualche strano motivo, questo sembra anche riguardare alcuni degli altri tipi che ho visto... mi chiedo se tutti siano affetti dallo stesso fenomeno.",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "noticed a lot of the growths either push me away or pull me in. you can feel some kind of force going through you when that happens. could prove useful sometimes",
+                "Item1": "ho notato che un sacco di queste masse o mi spingono o mi tirano verso loro. si riesce ad avvertire una specie di forza che ti attraversa quando succede. magari potrebbe tornare utile",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "gosh. i am SO glad i had an ice pack on me. it seems like the foggy, shimmery ones rapidly heat things up around them... including me. i wouldnt be surprised if some did the opposite. i heard this weird sound coming from them too...",
+                "Item1": "oh cielo. sono GRATO di aver avuto del ghiaccio istantaneo con me. sembra che quelle fosche e scintillanti tendano a scaldare la roba attorno a loro... incluso me. non mi sorprenderei se ce ne fossero altre in grado di fare l'opposto. sentivo anche uno strano suono provenire da loro...",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "make sure you have some antibiotics n such. i think the purple ones mess with your immune system. they have a vague purple haze around them... i sat next to one for a while to rest, and noticed my vital signs dropping on my chip. seems like some kind of sepsis response. i think i'll be fine",
+                "Item1": "assicuratevi di avere un pò di antibiotici e quant'altro. credo che quelle viola facciano casino col sistema immunitario. hanno una vaga foschia violacea attorno a loro... mi sono seduto accanto a una di esse per riposarmi un pò, poi ho notato dal mio chip che i miei segni vitali stavano precipitando. sembra che abbia avuto una sorta di reazione alla sepsi. ma credo che starò bene",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "okay. the shakey ones look really scary... they aren't. they send you flying... but, like, i can keep my feet pointed down the entire time. kind of similar to the bouncey things in the previous area i was in.",
+                "Item1": "ok. quelle tremolanti sembrano davvero spaventose... in realtà non lo sono. ti fanno volare... ma, tipo, riesco a tenere i miei piedi puntati giù tutto il tempo. simile alle cose rimbalzanti che c'erano nel luogo in cui stavo prima.",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "...\n<>...\n<>...\n<>the flying things. i dont know how they did that. holy... oh god. im fine now, but...<>\n\nhow to say this... theres weird sharp flying things. they make really weird loud noises... almost as if theyre laughing at me. they wind up sometimes and charge at me, trying to stab me. they got me once or twice, but... whenever they did that, they got stuck in the ground and i hit it a few times until it... uh... not sure... what happened, but it was gone. i think it came from one of the growths, but it was kind of moving.<>\n\ni got something after it disappeared... maybe its useful? it feels like its growing into something, ill wait and see.",
+                "Item1": "...\n<>...\n<>...\n<>quelle cose volanti. non so come abbiano fatto. dio santo... sto bene ora, ma...<>\n\nhow to say this... come lo spiego... ci sono delle strane cose appuntite che svolazzano. emettono dei rumori davvero strani... come se stessero ridendo di me. a volte si caricano e mi attaccano, cercando di pugnalarmi. mi hanno preso una o due volte, ma... ogni volta che lo facevano, si incastravano per terra e ne ho colpita una un paio di volte finché non... tipo... uh... non so che è successo, ma è sparita. credo siano uscite da una di queste masse, da una di quelle che tipo si muovono.<>\n\nho raccolto qualcosa dopo che è scomparsa... magari serve? sembra che stia crescendo in qualcosa, aspetterò e vedrò.",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "okay. good news and bad news. the thing i kept around after killing one of the flying things... it... grew into. more of the flying things. two of them... from one... they seemed to be slower in a group though... like, they were... giving me a chance to fight back? weird.<>\n\ni ate the cores i got from them, i didnt have any other ideas for what to do with it... it was. pretty good, actually. and it seems like it didnt morph into anything this time. maybe i could do this every once in a while to get more and more food? i cant exactly find much of it down here anyway",
+                "Item1": "okay. buone e cattive notizie. la cosa che mi sono tenuto dopo aver ucciso una di quelle cose volanti... è... cresciuta in. più cose volanti. due di esse... da una... sembravano essere più lente in gruppo però... tipo, è come se... mi stessero dando la possibilità di attaccarle? strano.<>\n\nho mangiato i nuclei che ho preso da loro, non avevo altre idee su cosa farcene... erano. molto buoni, in realtà. e sembra che stavolta non si siano trasformati in altro. e se facessi questo ogni tanto per prendere sempre più cibo? quaggiù non riesco esattamente a trovarlo",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "no clue where i am. i think i touched a weird growth and got... sent. somewhere. safely, though. still, no clue where. all i remember is it looking a bit more see-through than usual. almost as if i could see the place i ended up in...",
+                "Item1": "non ho idea di dove sono. credo di aver toccato una strana massa e sono... stato mandato. da qualche parte. al sicuro, comunque. anche se, non ho idea dove. tutto quello che ricordo è che aveva un aspetto più trasparente del solito. sembrava quasi che riuscissi a vederci dentro il posto in cui sono finito...",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "noticed a lot of these things drip liquids. doesnt seem like they do much else though. water source, maybe?",
+                "Item1": "ho notato che molte di esse gocciolano di liquidi. ma non sembra che facciano altro. possono essere una fonte di acqua, magari?",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "touched a gray one, it flashed white, made a weird noise. didnt feel much afterwards... until i tried using my laser drill. thing was out of power, when i was sure it wasnt a moment ago. checked the rest of the batteries i saved up, same story. weird. avoid. might be worth throwing myself at one of the zappy ones to recharge them...",
+                "Item1": "ne ho toccata una grigia, si è illuminata di bianco, ha fatto un rumore strano. dopo non ho sentito altro... finché non ho provato a usare la mia trivella laser. era completamente scarica, anche se ero certo che non lo fosse proprio un momento prima. ho controllato le altre batterie che mi sono tenuto dietro, stessa storia. che strano. evitatela. adesso potrebbe valere la pena gettarmi su una di quelle elettrizzate per ricaricarle...",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "eyes hurt. next to a super super bright one. doesnt seem like its doing anything other than... well.. blinding me. dont like it, but i prefer that over whatever other things they can do.",
+                "Item1": "mi fanno male gli occhi. mi sono avvicinato a una incredibilmente luminosa. sembra che non faccia altro... a parte.. accecarmi e basta. non mi piace, ma lo preferisco rispetto a qualsiasi altra roba possano fare.",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "the reddish ones blow up. run when it ticks down. i'm fine... god, i sure as hell almost wasn't.",
+                "Item1": "quelle rossastre esplodono. correte quando cominciano a ticchettare. sto bene... ma mio dio, ci mancava proprio un pelo.",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "found a weird hazy one. touched it, and i couldnt see for a bit... but when i opened my eyes, i saw some rope and a bag laying infront of me. the growth was gone. i cant complain. doesnt seem like it did anything else.",
+                "Item1": "ne ho trovata una caliginosa. l'ho toccata, e per un momento non riuscivo a vederci... ma quando ho aperto gli occhi, ho visto una borsa e della corda posizionate di fronte a me. la massa era sparita. non posso lamentarmi. non sembra che abbia fatto altro.",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "you can touch the green ones. theyre good. i liked that a lot. hehe. uh. the not geiger counter activating green ones. the good ones seem like they bounce up a bit. oh... uh... huh... i liked the green one a lot. i like the green one. you can touch it. i like the green one.",
+                "Item1": "quelle verdi si possono toccare. sono innocue. anzi mi è piaciuto molto. hehe. uh. sono quelle che non mandano in tilt i contatori geiger. le innocue sembrano rimbalzare un pochetto. oh... uh... huh... quella verde mi è piaciuta tantissimo. mi piace quella verde. si può toccare. mi piace quella verde.",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "found a burning one. touched it out of curiosity. don't do that. it was hot.",
+                "Item1": "ne ho trovata una che brucia. lho toccata per curiosità. non fatelo. era bollente.",
                 "Item2": "",
                 "Item3": "experiment"
             },
             {
-                "Item1": "huh. i was walking on one of the growth and it looked normal, but it suddenly made a sound and became different. like. it switched places? weird.",
+                "Item1": "huh. stavo camminando su una delle masse e sembrava normale, ma improvvisamente ha emesso un suono ed è cambiata. tipo ha. scambiato posto? che strano.",
                 "Item2": "",
                 "Item3": "experiment"
             }
@@ -6914,7 +6914,7 @@
             "Io ho tutto il tempo a disposizione. Di certo, non tu.",
             "Intrappolato in un'eternità.",
             "Prova, prova... È acceso?",
-            "Continui a mettere in pausa per vedere cosa c'ho da dire?",
+            "Continui a mettere in pausa per vedere che cosa ho da dire?",
             "Le stelle ti osservano.",
             "Dietro di te.",
             "Questo posto è più interessante di quanto tu possa comprendere.",
