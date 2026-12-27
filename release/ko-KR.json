@@ -1,7 +1,8 @@
 {
     "name": "한국어",
-    "description": "피드백이나 번역 개선점은 <color=\"yellow\">https://github.com/Kedr2806/scavgame-locale/issues</color>에 남겨 주세요.\n\n번역 업데이트: 2026-11-15\n\n<color=\"white\"><align=\"center\"><mspace=0.455em>-------------------------------------------------------------------------------------------------------------------</mspace></align></color>\n\n폰트 가독성 패치\n\n<color=\"yellow\">https://drive.google.com/file/d/1uWbEqpFBsPs51kaPNwlSqR2n1KfFaJ_m/view</color>\n\n<color=\"white\"><align=\"center\"><mspace=0.75em><line-height=70%>%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n%%%%<color=\"black\">%%%%%%%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%%<color=\"black\">%%</color>%<color=\"black\">%%</color>%<color=\"black\">%</color>%%%<color=\"black\">%%</color>%%<color=\"black\">%%%%%%%</color>%%%%\n%%%%<color=\"black\">%</color>%%%%%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%<color=\"black\">%%</color>%<color=\"black\">%</color>%%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%%%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%%%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%%%%</color>%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%%%<color=\"black\">%%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%%<color=\"black\">%</color>%%<color=\"black\">%%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%%%%</color>%<color=\"black\">%%</color>%%<color=\"black\">%</color>%%%%<color=\"black\">%%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%</color>%%%%%<color=\"black\">%</color>%%%%<color=\"black\">%%%%</color>%<color=\"black\">%</color>%%%<color=\"black\">%</color>%<color=\"black\">%%</color>%<color=\"black\">%</color>%%%%<color=\"black\">%</color>%%%%%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%%%%%%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%%%%%%%</color>%%%%\n%%%%%%%%%%%%%<color=\"black\">%</color>%%%<color=\"black\">%%</color>%%<color=\"black\">%%%%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%<color=\"black\">%%</color>%%%%%%%%%%%%\n%%%%<color=\"black\">%</color>%%<color=\"black\">%%%%%%</color>%<color=\"black\">%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%%%<color=\"black\">%</color>%%%<color=\"black\">%</color>%%<color=\"black\">%%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%<color=\"black\">%%%</color>%%%%\n%%%%%<color=\"black\">%%%%</color>%%<color=\"black\">%</color>%<color=\"black\">%%</color>%%%%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%<color=\"black\">%%</color>%<color=\"black\">%%%%</color>%%<color=\"black\">%%%%%</color>%%%%%\n%%%%%%<color=\"black\">%%</color>%<color=\"black\">%%%%%</color>%<color=\"black\">%%%</color>%<color=\"black\">%%</color>%%<color=\"black\">%%</color>%<color=\"black\">%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%%<color=\"black\">%%</color>%%%%<color=\"black\">%</color>%%%%\n%%%%%<color=\"black\">%</color>%%%%%%%<color=\"black\">%</color>%<color=\"black\">%%</color>%%%<color=\"black\">%%</color>%<color=\"black\">%%</color>%<color=\"black\">%</color>%%%<color=\"black\">%%</color>%<color=\"black\">%%%</color>%%<color=\"black\">%%%</color>%%%%\n%%%%%<color=\"black\">%</color>%<color=\"black\">%%%%%</color>%<color=\"black\">%</color>%%%%<color=\"black\">%%</color>%%%%%%%%<color=\"black\">%</color>%%%<color=\"black\">%</color>%<color=\"black\">%%</color>%%%%<color=\"black\">%</color>%%%%\n%%%%%%%%%%%%%<color=\"black\">%</color>%%%%<color=\"black\">%%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%<color=\"black\">%%%%%</color>%%<color=\"black\">%%</color>%<color=\"black\">%</color>%%%%%\n%%%%%<color=\"black\">%%%</color>%%<color=\"black\">%%%</color>%<color=\"black\">%%%</color>%%<color=\"black\">%%</color>%<color=\"black\">%%%%</color>%%%%<color=\"black\">%%%%</color>%%<color=\"black\">%%%</color>%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%%</color>%<color=\"black\">%%</color>%%%<color=\"black\">%</color>%%%%<color=\"black\">%</color>%<color=\"black\">%%</color>%%<color=\"black\">%</color>%%%<color=\"black\">%</color>%%<color=\"black\">%%</color>%%<color=\"black\">%%</color>%<color=\"black\">%%%</color>%%%%%\n%%%%<color=\"black\">%</color>%%%%<color=\"black\">%%</color>%%%%%%<color=\"black\">%%%</color>%<color=\"black\">%%%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%%%<color=\"black\">%%</color>%%<color=\"black\">%%%</color>%%%%\n%%%%%<color=\"black\">%%%</color>%%%<color=\"black\">%%%%%%%</color>%%%<color=\"black\">%</color>%%%<color=\"black\">%</color>%%<color=\"black\">%</color>%%<color=\"black\">%</color>%%<color=\"black\">%%</color>%%<color=\"black\">%</color>%%%%%%\n%%%%%<color=\"black\">%%%%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%<color=\"black\">%%</color>%%%<color=\"black\">%</color>%<color=\"black\">%%</color>%<color=\"black\">%%%</color>%%%<color=\"black\">%%%%%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%%\n%%%%%%%%%%%%<color=\"black\">%%%</color>%%<color=\"black\">%</color>%<color=\"black\">%%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%%%<color=\"black\">%</color>%%<color=\"black\">%</color>%%%%\n%%%%%%<color=\"black\">%</color>%<color=\"black\">%%%%%</color>%%<color=\"black\">%%%%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%%%<color=\"black\">%%</color>%<color=\"black\">%%%%%%%%</color>%%%%%%%\n%%%%<color=\"black\">%%</color>%%%%%%%%%%<color=\"black\">%%%</color>%%<color=\"black\">%%%%</color>%<color=\"black\">%%</color>%%<color=\"black\">%%%</color>%%%<color=\"black\">%</color>%<color=\"black\">%%</color>%%%%%\n%%%%%<color=\"black\">%</color>%%%%<color=\"black\">%%</color>%%%%<color=\"black\">%%%%</color>%%%%<color=\"black\">%</color>%<color=\"black\">%%</color>%<color=\"black\">%</color>%<color=\"black\">%%%%%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%%%%\n%%%%%<color=\"black\">%%%%%</color>%<color=\"black\">%%</color>%<color=\"black\">%</color>%<color=\"black\">%%%%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%<color=\"black\">%</color>%%%%%%<color=\"black\">%%%%%%</color>%%%%\n%%%%<color=\"black\">%%</color>%%%%<color=\"black\">%%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%%%%%%</color>%%<color=\"black\">%</color>%%<color=\"black\">%%%</color>%%<color=\"black\">%%</color>%%%%\n%%%%<color=\"black\">%%%</color>%%%%%%<color=\"black\">%%%%</color>%<color=\"black\">%</color>%%%<color=\"black\">%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%%<color=\"black\">%%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%%%%\n%%%%<color=\"black\">%%</color>%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%%<color=\"black\">%%</color>%<color=\"black\">%</color>%%%%%<color=\"black\">%</color>%%%<color=\"black\">%%%%</color>%%<color=\"black\">%</color>%%%<color=\"black\">%%</color>%%%%\n%%%%<color=\"black\">%</color>%%<color=\"black\">%%</color>%%%%%<color=\"black\">%%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%%<color=\"black\">%%</color>%%<color=\"black\">%%%%%</color>%<color=\"black\">%%%</color>%%%%%%\n%%%%<color=\"black\">%</color>%%<color=\"black\">%</color>%%<color=\"black\">%</color>%%<color=\"black\">%%%%%</color>%<color=\"black\">%</color>%%%<color=\"black\">%%</color>%<color=\"black\">%</color>%<color=\"black\">%%</color>%<color=\"black\">%%%%%%%%</color>%<color=\"black\">%</color>%%%%\n%%%%%%%%%%%%<color=\"black\">%</color>%%<color=\"black\">%%%%</color>%%<color=\"black\">%</color>%<color=\"black\">%%%%</color>%%%%%<color=\"black\">%</color>%%%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%%%%%%%</color>%<color=\"black\">%%%%%%</color>%<color=\"black\">%%%%%</color>%%%<color=\"black\">%%%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%%%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%</color>%%%%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%<color=\"black\">%</color>%%%%%%%%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%%</color>%%%<color=\"black\">%</color>%%<color=\"black\">%</color>%%%%%\n%%%%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%%<color=\"black\">%%%%%%</color>%<color=\"black\">%</color>%<color=\"black\">%%</color>%<color=\"black\">%</color>%<color=\"black\">%%%%%%%%</color>%%%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%<color=\"black\">%%</color>%%%<color=\"black\">%</color>%%%%%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%<color=\"black\">%</color>%%<color=\"black\">%%</color>%%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%%<color=\"black\">%%%</color>%<color=\"black\">%</color>%%%<color=\"black\">%%</color>%%<color=\"black\">%%%%</color>%%%%%%%<color=\"black\">%</color>%%%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%</color>%%%%%<color=\"black\">%</color>%%<color=\"black\">%%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%%%%%%<color=\"black\">%</color>%<color=\"black\">%%%%%</color>%<color=\"black\">%%%%%</color>%%%%\n%%%%<color=\"black\">%%%%%%%</color>%<color=\"black\">%%%</color>%<color=\"black\">%%%</color>%%%%<color=\"black\">%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%%\n%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%</line-height></mspace>\n\n<mspace=0.455em>-------------------------------------------------------------------------------------------------------------------</mspace></align></color>\n\n번역 제작자\n\n<color=\"white\">A토픽(topicular)</color> <color=\"yellow\">https://github.com/metnias</color>\n<color=\"white\">Enine</color> <color=\"yellow\">https://github.com/EnineStuxnet</color>\n<color=\"white\">당근멸치(CarrotAnchovy)</color> <color=\"yellow\">https://github.com/johypark97</color>\n<color=\"white\">멐(muqhc)</color> <color=\"yellow\">https://github.com/muqhc</color>\n<color=\"white\">쉘터캣(Shelt3redcat)</color>\n<color=\"white\">스탠다드(six-standard)</color> <color=\"yellow\">https://github.com/s1xs6d</color>\n<color=\"white\">옥꼬리(oakgall)\n진도리(DrawinDarwin)</color> <color=\"yellow\">https://github.com/DrawinDarwin</color>\n<color=\"white\">컨트롤캐럿(ControlCaret)</color> <color=\"yellow\">https://github.com/ControlCaret</color>\n<color=\"white\">케드르(Kedr2806)</color> <color=\"yellow\">https://github.com/Kedr2806",
-    "version": "1.0.2",
+    "description": "피드백이나 번역 개선점은 <color=\"yellow\">https://github.com/Kedr2806/scavgame-locale/issues</color>에 남겨 주세요.\n\n번역 업데이트: 2026-12-15\n\n<color=\"white\"><align=\"center\"><mspace=0.455em>-------------------------------------------------------------------------------------------------------------------</mspace></align></color>\n\n폰트 가독성 패치\n\n<color=\"yellow\">https://drive.google.com/file/d/1uWbEqpFBsPs51kaPNwlSqR2n1KfFaJ_m/view</color>\n\n<color=\"white\"><align=\"center\"><mspace=0.75em><line-height=70%>%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n%%%%<color=\"black\">%%%%%%%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%%<color=\"black\">%%</color>%<color=\"black\">%%</color>%<color=\"black\">%</color>%%%<color=\"black\">%%</color>%%<color=\"black\">%%%%%%%</color>%%%%\n%%%%<color=\"black\">%</color>%%%%%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%<color=\"black\">%%</color>%<color=\"black\">%</color>%%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%%%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%%%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%%%%</color>%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%%%<color=\"black\">%%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%%<color=\"black\">%</color>%%<color=\"black\">%%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%%%%</color>%<color=\"black\">%%</color>%%<color=\"black\">%</color>%%%%<color=\"black\">%%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%</color>%%%%%<color=\"black\">%</color>%%%%<color=\"black\">%%%%</color>%<color=\"black\">%</color>%%%<color=\"black\">%</color>%<color=\"black\">%%</color>%<color=\"black\">%</color>%%%%<color=\"black\">%</color>%%%%%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%%%%%%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%%%%%%%</color>%%%%\n%%%%%%%%%%%%%<color=\"black\">%</color>%%%<color=\"black\">%%</color>%%<color=\"black\">%%%%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%<color=\"black\">%%</color>%%%%%%%%%%%%\n%%%%<color=\"black\">%</color>%%<color=\"black\">%%%%%%</color>%<color=\"black\">%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%%%<color=\"black\">%</color>%%%<color=\"black\">%</color>%%<color=\"black\">%%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%<color=\"black\">%%%</color>%%%%\n%%%%%<color=\"black\">%%%%</color>%%<color=\"black\">%</color>%<color=\"black\">%%</color>%%%%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%<color=\"black\">%%</color>%<color=\"black\">%%%%</color>%%<color=\"black\">%%%%%</color>%%%%%\n%%%%%%<color=\"black\">%%</color>%<color=\"black\">%%%%%</color>%<color=\"black\">%%%</color>%<color=\"black\">%%</color>%%<color=\"black\">%%</color>%<color=\"black\">%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%%<color=\"black\">%%</color>%%%%<color=\"black\">%</color>%%%%\n%%%%%<color=\"black\">%</color>%%%%%%%<color=\"black\">%</color>%<color=\"black\">%%</color>%%%<color=\"black\">%%</color>%<color=\"black\">%%</color>%<color=\"black\">%</color>%%%<color=\"black\">%%</color>%<color=\"black\">%%%</color>%%<color=\"black\">%%%</color>%%%%\n%%%%%<color=\"black\">%</color>%<color=\"black\">%%%%%</color>%<color=\"black\">%</color>%%%%<color=\"black\">%%</color>%%%%%%%%<color=\"black\">%</color>%%%<color=\"black\">%</color>%<color=\"black\">%%</color>%%%%<color=\"black\">%</color>%%%%\n%%%%%%%%%%%%%<color=\"black\">%</color>%%%%<color=\"black\">%%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%<color=\"black\">%%%%%</color>%%<color=\"black\">%%</color>%<color=\"black\">%</color>%%%%%\n%%%%%<color=\"black\">%%%</color>%%<color=\"black\">%%%</color>%<color=\"black\">%%%</color>%%<color=\"black\">%%</color>%<color=\"black\">%%%%</color>%%%%<color=\"black\">%%%%</color>%%<color=\"black\">%%%</color>%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%%</color>%<color=\"black\">%%</color>%%%<color=\"black\">%</color>%%%%<color=\"black\">%</color>%<color=\"black\">%%</color>%%<color=\"black\">%</color>%%%<color=\"black\">%</color>%%<color=\"black\">%%</color>%%<color=\"black\">%%</color>%<color=\"black\">%%%</color>%%%%%\n%%%%<color=\"black\">%</color>%%%%<color=\"black\">%%</color>%%%%%%<color=\"black\">%%%</color>%<color=\"black\">%%%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%%%<color=\"black\">%%</color>%%<color=\"black\">%%%</color>%%%%\n%%%%%<color=\"black\">%%%</color>%%%<color=\"black\">%%%%%%%</color>%%%<color=\"black\">%</color>%%%<color=\"black\">%</color>%%<color=\"black\">%</color>%%<color=\"black\">%</color>%%<color=\"black\">%%</color>%%<color=\"black\">%</color>%%%%%%\n%%%%%<color=\"black\">%%%%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%<color=\"black\">%%</color>%%%<color=\"black\">%</color>%<color=\"black\">%%</color>%<color=\"black\">%%%</color>%%%<color=\"black\">%%%%%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%%\n%%%%%%%%%%%%<color=\"black\">%%%</color>%%<color=\"black\">%</color>%<color=\"black\">%%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%%%<color=\"black\">%</color>%%<color=\"black\">%</color>%%%%\n%%%%%%<color=\"black\">%</color>%<color=\"black\">%%%%%</color>%%<color=\"black\">%%%%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%%%<color=\"black\">%%</color>%<color=\"black\">%%%%%%%%</color>%%%%%%%\n%%%%<color=\"black\">%%</color>%%%%%%%%%%<color=\"black\">%%%</color>%%<color=\"black\">%%%%</color>%<color=\"black\">%%</color>%%<color=\"black\">%%%</color>%%%<color=\"black\">%</color>%<color=\"black\">%%</color>%%%%%\n%%%%%<color=\"black\">%</color>%%%%<color=\"black\">%%</color>%%%%<color=\"black\">%%%%</color>%%%%<color=\"black\">%</color>%<color=\"black\">%%</color>%<color=\"black\">%</color>%<color=\"black\">%%%%%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%%%%\n%%%%%<color=\"black\">%%%%%</color>%<color=\"black\">%%</color>%<color=\"black\">%</color>%<color=\"black\">%%%%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%<color=\"black\">%</color>%%%%%%<color=\"black\">%%%%%%</color>%%%%\n%%%%<color=\"black\">%%</color>%%%%<color=\"black\">%%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%%%%%%</color>%%<color=\"black\">%</color>%%<color=\"black\">%%%</color>%%<color=\"black\">%%</color>%%%%\n%%%%<color=\"black\">%%%</color>%%%%%%<color=\"black\">%%%%</color>%<color=\"black\">%</color>%%%<color=\"black\">%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%%<color=\"black\">%%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%%%%\n%%%%<color=\"black\">%%</color>%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%%<color=\"black\">%%</color>%<color=\"black\">%</color>%%%%%<color=\"black\">%</color>%%%<color=\"black\">%%%%</color>%%<color=\"black\">%</color>%%%<color=\"black\">%%</color>%%%%\n%%%%<color=\"black\">%</color>%%<color=\"black\">%%</color>%%%%%<color=\"black\">%%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%%<color=\"black\">%</color>%%<color=\"black\">%%</color>%%<color=\"black\">%%%%%</color>%<color=\"black\">%%%</color>%%%%%%\n%%%%<color=\"black\">%</color>%%<color=\"black\">%</color>%%<color=\"black\">%</color>%%<color=\"black\">%%%%%</color>%<color=\"black\">%</color>%%%<color=\"black\">%%</color>%<color=\"black\">%</color>%<color=\"black\">%%</color>%<color=\"black\">%%%%%%%%</color>%<color=\"black\">%</color>%%%%\n%%%%%%%%%%%%<color=\"black\">%</color>%%<color=\"black\">%%%%</color>%%<color=\"black\">%</color>%<color=\"black\">%%%%</color>%%%%%<color=\"black\">%</color>%%%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%%%%%%%</color>%<color=\"black\">%%%%%%</color>%<color=\"black\">%%%%%</color>%%%<color=\"black\">%%%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%%%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%</color>%%%%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%<color=\"black\">%</color>%%%%%%%%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%%</color>%%%<color=\"black\">%</color>%%<color=\"black\">%</color>%%%%%\n%%%%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%%<color=\"black\">%%%%%%</color>%<color=\"black\">%</color>%<color=\"black\">%%</color>%<color=\"black\">%</color>%<color=\"black\">%%%%%%%%</color>%%%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%<color=\"black\">%%</color>%%%<color=\"black\">%</color>%%%%%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%<color=\"black\">%</color>%%<color=\"black\">%%</color>%%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%</color>%<color=\"black\">%%%</color>%<color=\"black\">%</color>%%<color=\"black\">%%%</color>%<color=\"black\">%</color>%%%<color=\"black\">%%</color>%%<color=\"black\">%%%%</color>%%%%%%%<color=\"black\">%</color>%%%<color=\"black\">%</color>%%%%\n%%%%<color=\"black\">%</color>%%%%%<color=\"black\">%</color>%%<color=\"black\">%%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%%%%%%<color=\"black\">%</color>%<color=\"black\">%%%%%</color>%<color=\"black\">%%%%%</color>%%%%\n%%%%<color=\"black\">%%%%%%%</color>%<color=\"black\">%%%</color>%<color=\"black\">%%%</color>%%%%<color=\"black\">%%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%</color>%<color=\"black\">%%</color>%%<color=\"black\">%</color>%<color=\"black\">%</color>%%%%\n%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%</line-height></mspace>\n\n<mspace=0.455em>-------------------------------------------------------------------------------------------------------------------</mspace></align></color>\n\n번역 제작자\n\n<color=\"white\">A토픽(topicular)</color> <color=\"yellow\">https://github.com/metnias</color>\n<color=\"white\">Enine</color> <color=\"yellow\">https://github.com/EnineStuxnet</color>\n<color=\"white\">당근멸치(CarrotAnchovy)</color> <color=\"yellow\">https://github.com/johypark97</color>\n<color=\"white\">멐(muqhc)</color> <color=\"yellow\">https://github.com/muqhc</color>\n<color=\"white\">쉘터캣(Shelt3redcat)</color>\n<color=\"white\">스탠다드(six-standard)</color> <color=\"yellow\">https://github.com/s1xs6d</color>\n<color=\"white\">옥꼬리(oakgall)\n진도리(DrawinDarwin)</color> <color=\"yellow\">https://github.com/DrawinDarwin</color>\n<color=\"white\">컨트롤캐럿(ControlCaret)</color> <color=\"yellow\">https://github.com/ControlCaret</color>\n<color=\"white\">케드르(Kedr2806)</color> <color=\"yellow\">https://github.com/Kedr2806",
+    "version": "1.1.0",
+    "forceUnifont": true,
     "main": {
         "bandage": "붕대",
         "bandagedsc": "출혈을 늦추고 골절을 안정시키며 피부 치유를 돕는 붕대 한 뭉치. 근육 건강에는 효력이 없다.",
@@ -231,6 +232,8 @@
         "emergencylightdsc": "자그마한 일회용 비상 손전등이다. 배터리가 방전되기 전에 새 광원을 찾아야 한다. 사용하면 켜고 끈다.",
         "lantern": "랜턴",
         "lanterndsc": "밝은 노란색 수정이 들어있는 나무와 유리로 만든 단순한 랜턴.",
+        "flare": "비상 조명탄",
+        "flaredsc": "주변 환경을 비추기 위해 사용되는 경량 화공품. 한번 개봉하면 멈출 수 없고, 천천히 소모되며 불빛을 내뿜는다.",
         "lightbulb": "전구",
         "lightbulbdsc": "필라멘트를 가열해 빛을 내는 전등. 배터리를 사용하는 듯하다. 입에 넣지 말 것.",
         "nutrientbar": "영양 바",
@@ -288,7 +291,9 @@
         "rope": "로프",
         "ropedsc": "잎사귀를 엮어 만든 로프다. 제작에 쓸 수 있다.",
         "animalflesh": "동물 살점",
-        "animalfleshdsc": "이 행성에 서식하는 죽은 동물로부터 뜯어낸 고기 조각. 당신의 종족과 매우 비슷한 느낌이 있어 조금 배탈이 나지만 어느 정도 먹을 수는 있다.",
+        "animalfleshdsc": "이 행성에 서식하는 동물 사체에서 뜯어낸 고기 조각. 당신의 종족과 매우 비슷한 느낌이 있어 조금 배탈이 나지만 어느 정도 먹을 수는 있다.",
+        "cookedanimalflesh": "조리한 동물 살점",
+        "cookedanimalfleshdsc": "이 행성에 서식하는 동물 사체의 고기 조각을 구운 것. 단순하지만 역겹지는 않다.",
         "internalorgans": "내장",
         "internalorgansdsc": "당신과 비슷한 덩치를 가진 생물로부터 나온 듯 보이는 내장 뭉치. 주황색 눈이 튀어나온 것이 보인다. 배는 채워주지만 끔찍하리만치 거부감이 드는 데다 배탈에 시달리게 된다.",
         "blobflesh": "질퍽살",
@@ -777,7 +782,7 @@
         "sandrose": "모래 장미",
         "sandrosedsc": "모서리가 둥근 직사각형 모양의 큰 물건이 여러 개 자라난 듯 보이는 이상하게 아름다운 식물.",
         "scrapeater": "고철 투입구",
-        "scrapeaterdsc": "고철을 투입해 여십시오'라는 문구가 적힌 라벨이 붙어있다. 그 옆 작은 화면에 <color=#ffffff>\"<>%\"</color>라 떠 있다.",
+        "scrapeaterdsc": "\"고철을 투입해 여십시오\"라는 문구가 적힌 라벨이 붙어있다. 그 옆 작은 화면에 <color=#ffffff>\"<>%\"</color>라 떠 있다.",
         "shuttledoor": "셔틀 문",
         "shuttledoordsc": "안에 있는 것과 밖에 있는 것을 확실하게 구분 짓게끔 하는 커다란 강철판.",
         "shuttleelevator": "셔틀 엘리베이터",
@@ -1039,11 +1044,11 @@
         "impendingdoom": "불길한 예감",
         "horrified": "공포",
         "focused": "몰두",
-        "cargo": "화물 박힘",
+        "cargo": "화물 내장",
         "prosthesis": "의수족",
         "loosescrews": "나사 풀림",
         "bentprosthesis": "굽은 의수족",
-        "materialloss": "치명적인 재질 누락",
+        "materialloss": "치명적인 자재 손실",
 
         "braindamage4dsc": "...",
         "braindamage3dsc": "현 실 감각이점... 점멀어진 다.",
@@ -1094,7 +1099,7 @@
         "bleeding1dsc": "작은 상처에서 피가 새어 나오고 있다. 당장의 위험은 없다.",
         "bleeding2dsc": "꽤 큰 상처에서 피가 흘러나오고 있다. 건강하다면 치명적일 가능성은 낮지만, 위험한 건 마찬가지다.",
         "bleeding3dsc": "몸에서 많은 양의 출혈이 발생하고 있다. 치료하지 않으면 치명적일 수 있다.",
-        "bleeding4dsc": "<i>몸에서 생명이 쏟아져 나오자, 당신은 불멸이 아님을 떠올린다.",
+        "bleeding4dsc": "<i>생명이 쏟아져 나와 당신의 곁을 떠나니, 당신은 죽을 수밖에 없다는 것을 기억했다.",
         "internalBleeddsc": "체내에 들어가선 안 될 피가 고이고 있다. 응혈제나 L.R.D를 찾아야 한다.",
         "exertion1dsc": "가볍게 지친 수준이다. (<>%)",
         "exertion2dsc": "불편할 정도로 지쳐 행동을 취하는 것도 움직이는 것도 버겁다. (<>%)",
@@ -1116,9 +1121,9 @@
         "concussiondsc": "머리의 활력이 떨어져 의식을 잃었다. 머리가 회복되면 깨어날 것이다.",
         "unconsciousdsc": "외부 자극에 반응하지 않음. 기절.",
         "incapacitateddsc": "서 있거나 생각할 수 없다. 거의 아무 감각도 없다.",
-        "asleepdsc": "그냥 잠자고 있는 것뿐이다.",
-        "confused1dsc": "방향감각을 잃었다.",
-        "confused2dsc": "혼란스럽고 어지러워 주변 세상을 따라가는 데 어렵다.",
+        "asleepdsc": "그냥 자고 있을 뿐이다.",
+        "confused1dsc": "정신이 없다.",
+        "confused2dsc": "혼란스럽고 어지러워 상황 변화를 인지하기 어렵다.",
         "confused3dsc": "거의 의식이 없고, 당장이라도 쓰러질 것만 같다.",
         "tired1dsc": "졸음이 찾아오고 있다.",
         "tired2dsc": "슬슬 자야 할 시간이다.",
@@ -1133,7 +1138,7 @@
         "thirst1dsc": "약간 목마르다.",
         "thirst2dsc": "체내 수분 저하. 매우 목마르다.",
         "thirst3dsc": "몸이 말라가고 있고, 물을 갈망하고 있다. 머릿속이 갈증에 사로잡혔다.",
-        "thirst4dsc": "체액 부족으로 혈액이 위험할 정도로 줄어들고 끈적해지고 있다.\n<i>네 먼지는 이 땅과 하나가 되겠지...",
+        "thirst4dsc": "체액 부족으로 인해 혈액이 위험할 정도로 줄어들고 끈적해지고 있다.\n<i>당신의 먼지는 이 땅과 하나가 될 터이다...",
         "overhydrated1dsc": "갈증이 완전히 해소되었다. 당분간 물이 필요하지 않다. 갈증 속도가 두 배로 증가한다. 혈압이 올랐다.",
         "overhydrated2dsc": "필요 이상으로 물을 많이 마셨다. 이동 속도가 약간 느려진다. 갈증 속도가 두 배로 증가한다. 혈압이 올랐다.",
         "overhydrated3dsc": "과도한 물 섭취로 세포가 팽창하여 두개골 내 압력이 높아지고 뇌 혈류가 방해된다. 머리가 아프다... 갈증 속도가 두 배로 증가한다. 혈압이 매우 올랐다.",
@@ -1184,12 +1189,12 @@
         "irradiated1dsc": "이상하게 따끔거리고 불편하다.",
         "irradiated2dsc": "열이 나고 메스껍다. 피부가 뜨겁고 아프다. 뭔가 심각하게 잘못됐다. 두렵다.",
         "irradiated3dsc": "온몸이 끔찍하게 아프고 쑤신다. 숨쉬기도, 생각하기도 극도로 힘들다. 끔찍하다.",
-        "irradiated4dsc": "<i>어두운 밤을 쉬이 받아들이지 않겠네...",
+        "irradiated4dsc": "<i>어두운 밤을 순순히 받아들이지는 못하겠다...",
         "barotrauma1dsc": "높은 외기압. 임무 목표가 그 어느 때보다 더 가깝다.",
         "barotrauma2dsc": "주위 공기가 불편하리만치 갑갑해지고 있다. 서둘러야 한다.",
         "barotrauma3dsc": "압력에 머리가 아파지기 시작한다. 더 심해지기 전에 서둘러야만 한다.",
         "barotrauma4dsc": "숨을 쉬기가 힘들다... 공기의 무언가가 당신을 서서히 죽이고 있다. <i>거의 다 왔는데 죽고 싶진 않잖아...",
-        "energizeddsc": "지구력과 피로도가 차감되는 정도가 줄어들었다 (<>).",
+        "energizeddsc": "지구력 소모와 졸음이 줄어들었다 (<>).",
         "hemothoraxdsc": "내출혈로 흉막강에 피가 고여, 서서히 호흡 능력을 손상한다. 흉강 드레인을 사용하자.",
         "hollowdsc": "",
         "badsleepdsc": "당신 허리가 당신이 고른 잠자리를 그리 좋아하지 않은 것 같다. 다음에는 좀 더 부드러운 표면을 선택해 보자. 의식이 둔해졌다.",
@@ -1249,7 +1254,7 @@
         "layermodifier11": "요동치는",
         "layermodifier12": "빛나는",
         "layermodifier13": "산소가 풍부한",
-        "layermodifier14": "무균의",
+        "layermodifier14": "항균의",
         "layermodifier15": "안정된",
         "layermodifier16": "아름다운",
         "layermodifier17": "흉한",
@@ -1547,17 +1552,22 @@
         "startrundsc": "아래 동굴로 내려갑니다",
         "next": "다음",
         "nextdsc": "종족 선택으로 넘어갑니다",
-        "savecontinuemenu": "원정 이어하기",
-        "savecontinuemenudsc": "이전에 저장한 탐험을 이어합니다.",
+        "savecontinuemenu": "원정 이어하기...",
+        "savecontinuemenudsc": "저장된 탐험 목록을 봅니다.",
+        "cheatedwarning": "치트 사용!",
+        "savesempty": "(아무것도 없다)",
         "char0name": "[SAW-01] \"엑스페리먼트\"",
+        "char0short": "SAW-01",
         "char0desc": "[종족] \"갯과\"\n[호출_답변] \"으, 응? 나? 내가 갈 차례야..?\"\n[예상_성공률] \"0.00374%\"\n[비고] \"흥미로울 것 없음\"",
         "char0quirks": "[갯과] - 당신의 위장은 테오브로민을 잘 받아들이지 못합니다.\n[생체발광_시야] - 비상시 자신이 광원이 됩니다.",
         "char1name": "[SAW-03] \"밀키\"",
+        "char1short": "SAW-03",
         "char1desc": "[종족] \"갯과\"\n[호출_답변] \"응하도록 하지.\"\n[예상_성공률] \"0.0103%\"\n[비고] \"좀 거만함\"",
-        "char1quirks": "[기면증] - 수면 주기가 훨씬 짧지만, 거친 표면에 자도 불이익이 없습니다.\n[단신] - 당신은 조그맣습니다!\n[발달한_눈] - 더 잘 볼 수 있고, 광원이 더 멀리까지 닿습니다.\n[반초식성] - 고기를 먹으면 약간 배탈이 나고 영양분도 적게 얻습니다.\n[허약함] - 신체와 저항 경험치 획득량이 절반으로 감소합니다.\n[명사수] - 샷건에 장전할 때 탄약 박스를 바로 사용할 수 있고, 총기를 다룰 때 단축키를 사용할 수 있으며, 탄약 수를 확인할 수 있습니다.\n[철벽] - 정신적으로 쉽게 무너지지 않습니다. 정말 절박한 상황이 아니라면 남에게 살갑게 굴지 않습니다.\n[갯과] - 당신의 위장은 테오브로민을 잘 받아들이지 못합니다.",
+        "char1quirks": "[기면증] - 수면 주기가 훨씬 짧지만, 거친 표면에서 자도 불이익이 없습니다.\n[단신] - 당신은 조그맣습니다!\n[발달한_눈] - 더 잘 볼 수 있고, 광원이 더 멀리까지 닿습니다.\n[반초식성] - 고기를 먹으면 약간 배탈이 나고 영양분도 적게 얻습니다.\n[허약함] - 신체와 저항 경험치 획득량이 절반으로 감소합니다.\n[명사수] - 샷건에 장전할 때 탄약 박스를 바로 사용할 수 있고, 총기를 다룰 때 단축키를 사용할 수 있으며, 탄약 수를 확인할 수 있습니다.\n[철벽] - 정신적으로 쉽게 무너지지 않습니다. 정말 절박한 상황이 아니라면 남에게 살갑게 굴지 않습니다.\n[갯과] - 당신의 위장은 테오브로민을 잘 받아들이지 못합니다.",
         "char2name": "[SAW-12] \"듄\"",
+        "char2short": "SAW-12",
         "char2desc": "[종족] \"충류\"\n[호출_답변] \"후으... 듀-운 갈 시간..?\"\n[예상_성공률] \"0.001%\"\n[비고] \"으엑! 침 흘리고 있어!\"",
-        "char2quirks": "[수생] - 물속에서 숨을 쉴 수 있으며, 물속에서 자는 것을 좋아합니다.\n[무모] - 털이 없어 주변 온도에 취약합니다. 몸이 훨씬 빨리 마릅니다. 지하수 및 다른 액체는 체온을 안정시켜 줍니다.\n[동족포식] - 날고기를 먹거나 시체를 훼손해도 불이익이 없습니다. 대체로 식중독에 면역입니다.\n[육식성] - 과일을 먹으면 곧바로 토해냅니다.\n[근육뇌] - <i>생각</i>이라는 걸 하지 않습니다. 지성 경험치 획득량이 절반으로 감소합니다.\n[무감각] - 기분 변화가 3분의 1만큼 줄어듭니다. 포옹하거나 흥정할 수 없습니다. 사람을 죽이는 일을 대수롭지 않게 여깁니다.\n[키틴질] - 키틴질 돌기가 신체적 외상에 대한 저항력을 높여줍니다.",
+        "char2quirks": "[수생] - 물속에서 숨을 쉴 수 있으며, 물속에서 자는 것을 좋아합니다.\n[맨살] - 털이 없어 주변 온도에 취약합니다. 몸이 훨씬 빨리 마릅니다. 지하수 및 다른 액체는 체온을 안정시켜 줍니다.\n[동족포식] - 날고기를 먹거나 시체를 훼손해도 불이익이 없습니다. 대체로 식중독에 면역입니다.\n[육식성] - 과일을 먹으면 곧바로 토해냅니다.\n[근육뇌] - <i>생각</i>이라는 걸 하지 않습니다. 지성 경험치 획득량이 절반으로 감소합니다.\n[무감각] - 기분 변화가 3분의 1만큼 줄어듭니다. 포옹하거나 흥정할 수 없습니다. 사람을 죽이는 일을 대수롭지 않게 여깁니다.\n[키틴질] - 키틴질 돌기가 신체적 외상에 대한 저항력을 높여줍니다.",
         "characterunlock": "[접근_거부]",
         "characterunlockdsc": "이 캐릭터를 사용하려면 이전 캐릭터로 목표를 완수해야 합니다.",
         "presetnormal": "험난",
@@ -1661,6 +1671,8 @@
         "runsettemperatureoffsetdsc": "환경이 평균적으로 얼마나 더 따뜻하거나 차가울지 정합니다",
         "runsetallowlayerendmovement": "층 끝에서 움직임 허용",
         "runsetallowlayerendmovementdsc": "이걸 켜면 층 바닥에 도달한 뒤에도 움직임에 제약이 없습니다. 바닥에서 파밍할 수 있게 되면 밸런스가 무너지므로, 꺼 두는 것을 권장합니다.",
+        "runseteldercount": "5층 중대한 위협 수",
+        "runseteldercountdsc": "5층에서 나타나는 엘더 가시거미 수를 정합니다.",
         "runsetlockpickprecision": "자물쇠 따기 허용 범위",
         "runsetlockpickprecisiondsc": "자물쇠 따기 미니 게임에서 각도 정밀도가 얼마나 넓은지 정합니다",
         "runsetambientlight": "주변광",
@@ -2178,6 +2190,12 @@
         "moodrange10": "황홀함",
         "moodrangewiped": "공허함",
         "moodrangeyethopeful": ", 그래도 희망적",
+        "itemon": " (켜짐)",
+        "itemoff": " (꺼짐)",
+        "itemstrobe": " (점멸)",
+        "itemlowlight": " (저출력)",
+        "itemhighlight": " (고출력)",
+        "itemcooldown": " (재사용 대기)",
         "wiki": "위키",
         "discord": "디스코드 서버",
         "translations": "번역 저장소",
@@ -2415,9 +2433,9 @@
         "labenternote": "얼마 지나지 않아, 하늘에서 섬광이 번쩍이더니 정체를 알 수 없는 요란한 신호음이 울려 퍼진다.<>\n\n새로 마주한 바깥 풍경을 감상하는 사이 몇 분이 흐른다. 그러다 정체 모를 포드 하나가 그리 멀지 않은 곳에 굉음을 내며 추락한다.<>\n\n여정 내내 수백 개의 구명 포드를 봐 왔지만, 이건 지금까지 본 것들과는 전혀 다르게 생겼다. 당신을 위해 보낸 것이라는 생각이 든다.<>\n\n마음속에서 그 부름에 응하지 않고 멀리, 아주 멀리 달아나고 싶다는 열망이 치솟는다. 하지만...<>\n햇빛 아래에서 시간이 지날수록, 복부에 박힌 물체가 고통스러울 만큼 꿈틀거리며 점점 더 강하게 진동하는 것 같다.<>\n\n이대로라면 심장이 곧 처참히 파열될지도 모른다는 두려움에, 당신은 체념한 듯 구명 포드에 오른다.\n이윽고 갑작스러운 충격이 당신을 바닥에 내동댕이친다. 포드가 상승하고 있다.<>\n\n어디로 향하는지는 알 수 없지만, 적어도 이것을 내려보낸 자는 알고 있으리라는 생각에 조금 안심이 된다. 당신은 몸을 웅크리고 편히 자리를 잡은 채 기다리기로 한다.<>\n\n갑자기 눈부신 섬광이 시야를 뒤덮는다. 처음 이곳에 도착했을 때 느꼈던 것과 똑같은, 형언할 수 없는 감각이 온몸을 관통한다.\n\n감각이 잦아든 뒤, 당신은 포드 밖을 내다본다. 사방으로 흐릿한 푸른 하늘이 펼쳐져 있고, 아래에는 푸른 숲으로 보이는 곳 한가운데 어떤 거대한 시설이 자리 잡고 있다.<>\n\n포드는 그 시설의 해치 같은 곳 안으로 천천히 들어간다. 곧, 포드가 고정되고 철문이 열린다. 당신의 눈앞에 드러난 것은...",
         "biopodnote": "머릿속에 폭발성 칩이 든 채로 간수들에게 저항하는 것은 자살이나 다름없다. 몸통에 박힌 기묘한 물체도 너무 오래 몸 안에 두면 위험할 것 같다. 더 나은 선택지가 없는 당신은, 주어진 명령을 따른다.<>\n\n곧 당신은 무장한 경비원들의 호위를 받으며 액체로 가득 찬 거대한 캡슐이 놓인 방으로 옮겨진다. 전에도 동족들이 이런 캡슐 안에 들어 있는 걸 본 적이 있다. 그게 무슨 의미인지도 잘 알고 있다.<>\n\n목표를 완수했지만, 결국 이 감옥으로 돌아오게 되었을 뿐이다. 그저 기업의 졸개로 이용당했을 뿐이다. 그래도 임무가 완수된 이상, 더 이상 영문도 모르는 이들이 동굴 속으로 죽으러 보내지지 않으리라는 사실을 위안으로 삼는다.<>\n\n그 생각에 마음을 가라앉히며, 당신은 여정에서 얻은 온갖 장비를 마지못해 내려놓고 바이오 포드에 들어갈 준비를 한다. 화물이 안정되는 것 같다...<>\n\n온몸에 갖가지 관과 전선이 연결된 채, 천천히 액체 속으로 잠기며, 당신은 과학자가 한 말을 떠올린다. 적어도 여기서는 더 나은 삶을 살게 될 것이다. 더 많은 혜택, 더 많은 자유, 더 나은 음식, 이곳에서 행해지는 온갖 실험으로 다칠 위험 없는 삶... 의식이 흐려지고 깊은 잠에 빠져들면서, 당신의 얼굴에 희미한 미소가 번진다.",
         "biopodnotealt": "당신은 순식간에 끌려가 결박당하고, 장비를 빼앗긴 뒤, 뇌와 신체의 나머지 부위에 더 큰 손상이 생기지 않도록 소생 처치를 받는다.\n\n조금 뒤, 당신은 무장한 경비원들의 호위를 받으며 액체로 가득 찬 거대한 캡슐이 놓인 방으로 옮겨진다. 전에도 동족들이 이런 캡슐 안에 들어 있는 걸 본 적이 있다. 그게 무슨 의미인지도 잘 알고 있다.<>\n\n목표를 완수했지만, 결국 이 감옥으로 돌아오게 되었을 뿐이다. 그저 기업의 졸개로 이용당했을 뿐이다. 그래도 임무가 완수된 이상, 더 이상 영문도 모르는 이들이 동굴 속으로 죽으러 보내지지 않으리라는 사실을 위안으로 삼는다.<>\n\n그 생각에 마음을 가라앉히며, 당신은 바이오 포드에 들어갈 준비를 한다. 화물이 안정되는 것 같다...<>\n\n온몸에 갖가지 관과 전선이 연결된 채, 천천히 액체 속으로 잠기며, 당신은 과학자가 한 말을 떠올린다. 적어도 여기서는 더 나은 삶을 살게 될 것이다. 더 많은 혜택, 더 많은 자유, 더 나은 음식, 이곳에서 행해지는 온갖 실험으로 다칠 위험 없는 삶... 의식이 흐려지고 깊은 잠에 빠져들면서, 당신의 얼굴에 희미한 미소가 번진다.",
-        "biopodnotealt2": "당신은 순식간에 결박당한 채 끌려가고, 모든 것을 빼앗긴 뒤, 뇌와 신체의 나머지 부위에 더 큰 손상이 생기지 않도록 소생 처치를 받는다.\n\n한참의 시간이 흐른 뒤, 당신은 무장한 경비병들에게 이끌려 액체로 가득 찬 거대한 캡슐이 놓인 방으로 옮겨진다. 전에도 동족들이 이런 캡슐 안에 들어 있는 걸 본 적이 있다. 그게 무슨 의미인지도 잘 알고 있다.<>\n\n이 감옥에서 벗어나기 위해 그토록 애썼지만, 아무 소용도 없다. 의미 없는 몸부림일 뿐이다. 그래도 임무가 완수된 이상, 더 이상 영문도 모르는 이들이 동굴 속으로 죽으러 보내지지 않으리라는 사실을 위안으로 삼는다.<>\n\n그 생각에 마음을 가라앉히며, 당신은 바이오 포드에 들어갈 준비를 한다.<>\n\n온몸에 갖가지 관과 전선이 연결된 채, 천천히 액체 속으로 잠기며, 당신은 자신의 실패를 곱씹는다. 자유를 맛보기 직전이었는데, 간수들에게 철저한 복수를 하기 직전이었는데... 결국 모든 게 허무하게 끝났다. 조금만 더 애썼더라면... 의식이 흐려지고 깊은 잠에 빠져들면서, 당신의 미간이 찌푸려진다.",
+        "biopodnotealt2": "당신은 순식간에 결박당한 채 끌려가고, 모든 것을 빼앗긴 뒤, 뇌와 신체의 나머지 부위에 더 큰 손상이 생기지 않도록 소생 처치를 받는다.\n\n한참 시간이 흐른 뒤, 당신은 무장한 경비병들에게 이끌려 액체로 가득 찬 거대한 캡슐이 놓인 방으로 옮겨진다. 전에도 동족들이 이런 캡슐 안에 들어 있는 걸 본 적이 있다. 그게 무슨 의미인지도 잘 알고 있다.<>\n\n이 감옥에서 벗어나기 위해 그토록 애썼지만, 아무 소용도 없다. 의미 없는 몸부림일 뿐이다. 그래도 임무가 완수된 이상, 더 이상 영문도 모르는 이들이 동굴 속으로 죽으러 보내지지 않으리라는 사실을 위안으로 삼는다.<>\n\n그 생각에 마음을 가라앉히며, 당신은 바이오 포드에 들어갈 준비를 한다.<>\n\n온몸에 갖가지 관과 전선이 연결된 채, 천천히 액체 속으로 잠기며, 당신은 자신의 실패를 곱씹는다. 자유를 맛보기 직전이었는데, 간수들에게 철저한 복수를 하기 직전이었는데... 결국 모든 게 허무하게 끝났다. 조금만 더 애썼더라면... 의식이 흐려지고 깊은 잠에 빠져들면서, 당신의 미간이 찌푸려진다.",
         "escapenote1": "복도 끝에서 눈 부신 빛이 퍼져 나온다. 바깥에서 바람이 불어오는 듯한 소리가 들린다.\n<>\n마침내 막바지에 다다랐다. 당신은 다른 이들이 갖지 못했던 능력과 고집으로 간수들을 꺾어냈다.\n<>\n온몸이 아프고 지쳤으나, 그럼에도 당신은 확고하게 빛을 향해 나아간다.",
-        "escapenote2": "...그러니까, 이 풍경이 바로 그동안 그들이 숨겨왔던 거란 말이지.\n<>\n처음 보는 주변 풍경의 아름다움에 감탄하던 당신은, 방금 빠져나온 곳에서 들려온 큰 소리에 아직 멈출 수 없다는 사실을 깨닫는다.\n선택의 여지조차 없이, 당신은 갈색 가지가 돋은 커다란 초록색 식물들이 무성하게 자라난 곳으로 달려 나간다.\n<>\n달린다.<>\n계속 달린다.<>\n다리에 힘이 완전히 풀릴 때까지, 당신은 멀리, 더 멀리 달린다.\n<>\n...\n<>\n정적. 지저귀는 소리와 바람 소리 외에는 아무것도 들리지 않는다. 건물들은 이미 지평선 너머로 사라져 더는 보이지 않는다.\n<>\n...\n<>\n당신은 자유를 얻어 냈다.",
+        "escapenote2": "...그러니까, 이 풍경이 바로 그동안 그들이 숨겨왔던 거란 말이지.\n<>\n처음 보는 주변 풍경의 아름다움에 감탄하던 당신은, 방금 빠져나온 곳에서 들려온 큰 소리에 아직 멈출 수 없다는 사실을 깨닫는다.\n선택의 여지조차 없이, 당신은 굵은 갈색 줄기가 돋은 커다란 초록색 식물들이 무성하게 자라난 곳으로 달려 나간다.\n<>\n달린다.<>\n계속 달린다.<>\n다리에 힘이 완전히 풀릴 때까지, 당신은 멀리, 더 멀리 달린다.\n<>\n...\n<>\n정적. 지저귀는 소리와 바람 소리 외에는 아무것도 들리지 않는다. 건물들은 이미 지평선 너머로 사라져 더는 보이지 않는다.\n<>\n...\n<>\n당신은 자유를 얻어 냈다.",
         "mercnote1": "당신은 탁 트인 바깥 공기와 당신 사이를 가로막던 마지막 자갈과 암석층을 뚫는다.<>\n\n당신은 지옥 속을 헤쳐나왔고, 이제는 시체가 된 수천 명을 제친 채, 주어진 목표를 완수한 최초의 존재가 되었다...\n...그럼에도, 당신은 이것이 그저 어떤 거대한 일의 시작점일 뿐이라고만 느껴진다.<>\n\n차가운 자갈 바닥 위로 당신은 발을 내디딘다. 지평선 너머로 건물들, 산들, 그리고 여러 무리의 사람들이 모습을 드러낸다. 당신은 지면에 도달했다.",
         "mercnote2": "갑자기, 하늘에서 섬광이 번쩍이더니 정체를 알 수 없는 요란한 신호음이 울려 퍼진다.<>\n\n새로 마주한 바깥 풍경을 감상하는 사이 몇 분이 흐른다. 그러다 정체 모를 포드 하나가 그리 멀지 않은 곳에 굉음을 내며 추락한다.<>\n\n여정 내내 수백 개의 구명 포드를 봐 왔지만, 이건 지금까지 본 것들과는 전혀 다르게 생겼다. 당신을 위해 보낸 것이라는 생각이 든다...\n...하지만 당신은 포드에 타길 거부한다. 저들이 당신에게, 그리고 그토록 수많은 이들에게 벌인 짓을 곱씹으며.<>\n\n그 간수들은 대가를 치러야 한다. 죽어야만 한다. 그들이 원하는 일이라면 무엇이든 하는 또 하나의 장기짝이 될 생각은 없다. 그들이 이 세월 동안 쌓아 올린 모든 것을 철저히 무너뜨릴 때까지, 그들이 있는 곳으로는 돌아가지 않는다.<>\n\n당신 안에서 증오가 불타오른다. 그들이 이 모든 걸 그냥 넘어가게 두지 않을 것이다. 그들의 포드도, 그들의 임무도, 그들이 시키려는 그 무엇도, 전부 엿이나 먹으라지.<>\n\n고로 당신은 머무른다.<>\n\n...<>\n\n햇빛 아래로 나온 뒤로 몸속의 화물이 불규칙하게 꿈틀대기 시작했다는 것은 이미 알고 있었다.\n잠시 망설인다. 몸에 박힌 그 물건에 분명 뭔가 일어나고 있고, 시간이 지날수록 점점 심해지고 있다. 이대로 밖에 머물렀다간 끔찍한 일이 벌어질 것만 같다...<>\n\n...하지만 돌아갈 수는 없다.\n\n당신의 스카프. 그러고 보니, 오는 길에 발견한 신체 칩 중 하나에 \"재생\"이라는 말이 적혀 있었던 게 떠오른다. 어쩌면 괜찮을지도?<>\n\n...<>\n\n아프다. 엄청나게 아프다. 화물이 뭔가 단단히 잘못된 것 같다. 가슴이 타는 것만 같다. 온몸이 감전당하는 것만 같다. 이제는 제대로 서 있을 수조차 없다. 아프다.\n\n포드의 신호음이 점점 커진다. 당신은 기어서라도 저기에 서둘러 오르지 않으면 곧 죽으리라는 것을 깨닫는다. 머릿속이 어지럽게 돌아가기 시작한다. 하찮은 복수 따위에 정말 목숨을 걸 생각인가?<>\n\n하지만 당신은 움직일 수 없다. 고통이 너무나도 심하다. 아프다. 아프다. 아프다. 아프다. 아ㅍ\n██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████",
         "mercnote3": "...<>\n\n...<>\n\n..?<>\n\n뭐지..?<>\n\n나는 어디에..?\n\n왜...<>\n\n아프다...<>\n\n...<>\n\n무슨 일이 있었던 거지...?<>\n\n이 스카프는... 난...<>\n\n...<>\n\n...기억났다.<>\n\n...해야 할 일이 무엇인지.",
@@ -4195,7 +4213,7 @@
                 "어... 저게 그거인건...가...?"
             ],
             "cargo2": [
-                "저건... 배터리가 아니... 저, 저게 뭘 하는거지...?"
+                "저건... 배터리가 아닌... 저, 저게 대체 뭘... 하는...?"
             ],
             "cargoimpale": [
                 "아아아악! 대체 뭐야!? 왜?"
@@ -4237,13 +4255,13 @@
                 "(...내가 말을 할 리가 있나. 그 일을... 겪었는데.)"
             ],
             "labthink1": [
-                "(지금이 기회인데... 만약... 내가 총 같은 거라도 가지고 있었다면...)"
+                "(지금 이 순간이면... 만약... 만약 나한테 총 같은 거라도, 뭐라도 있다면...)"
             ],
             "labthink2": [
-                "(그놈을... 죽일 수 있겠지. 천장에 붙은 저걸 쏘고... 저 쇠창살을 지나는 거야. 그리고 탈출..?)"
+                "(그러면... 저 놈을 죽일 수 있겠지. 천장에 붙은 걸 쏘고... 저 쇠창살 너머로 지나가고. 그리고 탈출...?)"
             ],
             "labthink2chip": [
-                "(내가... 아니. 난 못 해. 칩으로 날 죽이겠지. 젠장.)"
+                "(그러면... 아냐. 안 돼. 칩 때문에 살해당할 거야. 젠장.)"
             ],
             "labshoot": [
                 "느아아아아아아!! 좆 까!!! 너네들을 더 이상 참아주지 않겠어!!!"
@@ -4345,15 +4363,15 @@
                 "유쾌하다.",
                 "이거 적당하군.",
                 "좋다.",
-                "미각을 적절하게 자극하는 것이 인상적이군.",
+                "미각을 적절하게 자극하는 맛이 인상적이군.",
                 "이 정도 탐닉해서 나쁠 건 없겠지.",
-                "선호하는 구강 정화제.",
+                "이상적인 미뢰 정화제.",
                 "이걸로 충분하겠군."
             ],
             "eatMediocre": [
                 "불만족.",
                 "이것이 현 상황에서 진정 최선인 건가?",
-                "페인트가 마르는 거 구경하는 것만큼이나 흥미롭군.",
+                "말라가는 페인트를 구경하는 것만큼이나 흥미롭군.",
                 "질리는군..",
                 "필요 열량만큼은 충족하는 것 같다.",
                 "딱히 인상에 남는 맛은 아니다.",
@@ -4494,7 +4512,7 @@
                 "배가... 울부짖는다...",
                 "아사 임박.",
                 "영양... 필요...",
-                "음식은 생존에 필수 불가결이다."
+                "음식은 생존에 필수 불가결하다."
             ],
             "thirsty": [
                 "수분 섭취가 필요하다.",
@@ -4541,7 +4559,7 @@
                 "감염이다."
             ],
             "limbskin": [
-                "<limb>의 몇몇 상처가 개방된 채다.",
+                "<limb>에 수 군데의 개방성 상처가 있다.",
                 "<limb> 쪽이 찢겨나갔다.",
                 "내 <limb> 쪽에 손상이 있다.",
                 "<limb> 표면에 상처가 있다.",
@@ -4671,7 +4689,7 @@
             ],
             "bleeding": [
                 "피가 내 몸에서 빠져나가고 있군. 이러면 안 될 텐데 말이다.",
-                "이 출혈을 멎게 해야만 한다",
+                "이 출혈을 멎게 해야만 한다.",
                 "상처를 지져야 한다.",
                 "이 상처는 긴급한 처치를 요구한다.",
                 "피가 빠져나간다.",
@@ -4749,7 +4767,7 @@
                 "또 한 명.",
                 "또 한 놈 갔군.",
                 "꽤 고통스러웠을 것이라 짐작한다.",
-                "수를 세보지 않아서 안타깝게 됐군.",
+                "네가 몇 번째인지 세보지 않아서 안타깝게 됐군.",
                 "좋은 시간을 보내진 않았군.",
                 "장사라도 지내 줄까.",
                 "뭔가 들고 있는 것은 없나?",
@@ -4758,7 +4776,7 @@
                 "지루한 풍경이다.",
                 "인사할게.",
                 "이런 걸 갖고 있다니 인심도 좋아라.",
-                "네 산소는 잘 써먹도록 하지.",
+                "네가 쓰지 않은 산소는 잘 써먹도록 하지.",
                 "정말 비위생적이다.",
                 "이렇게 명을 달리하다니 실망감이 크군.",
                 "나약한 것.",
@@ -5341,7 +5359,7 @@
                 "...정말 제정신이 아니군. 그만둬."
             ],
             "braindamagedresponse": [
-                "말이 되는 소리를 하던가.",
+                "말이 되는 소리를 하든가.",
                 "뇌에 쥐라도 난 게 분명하군."
             ],
             "hotresponse": [
@@ -5680,7 +5698,7 @@
                 "듀-운 탄다!",
                 "듀-운 너무 뜨거!!",
                 "차가우-운 거... 필-요해...",
-                "너무... 더-워...",
+                "너무... 더-워어...",
                 "느으으... 어..지러워!"
             ],
             "exerted": [
@@ -5803,7 +5821,7 @@
                 "듀-운 씻-어야 한다...",
                 "듀-운 냄새 난다.",
                 "더럽다.",
-                "냄-새 냄새.",
+                "냄-새애 냄새.",
                 "지-독한 냄새.",
                 "지독해. 나빠!",
                 "너무 지-독해."
@@ -5903,7 +5921,7 @@
                 "끝...이야..?",
                 "끝.....났어...",
                 "아-직이야...",
-                "으으... 듀-운... 도-와..."
+                "으으... 듀-운... 도-와아..."
             ],
             "magicheal": [
                 "어엉..."
@@ -5960,7 +5978,7 @@
                 "모-른다."
             ],
             "labthink1": [
-                "(배고파...)"
+                "(배 고프다...)"
             ],
             "labthink2": [
                 "(듀-운 음식 보인다. 듀-운 가진다. 듀-운 가-안다.)"
@@ -5984,102 +6002,102 @@
                 "느르우으아아아아!!",
                 "주-욱이러 가-안다!!!",
                 "듀-운한테 와-라!!!",
-                "듀-운 살-점 뜯-어먹는다!!!"
+                "듀-운 살-점 뜯-는다!!!"
             ],
             "tradermeetnormal": [
                 "으음... 안-녕....",
                 "환-영해... 친-구...",
-                "친-구... 안-녕... 앉-아...",
+                "친-구... 안-녀엉... 앉-아...",
                 "안-녕... 친-구... 사-람...",
-                "이-리... 와... 친-구...",
+                "여-기... 와라... 친-구...",
                 "여기... 친-구..."
             ],
             "tradermeetgood": [
                 "꺅! 안-녕!",
-                "으음... 친-구... 잘 왔-다... 안전해...",
-                "친-구! 안-녕...! 어때...?",
-                "듄이 찾았다... 좋-은 친-구!...",
+                "으음... 친-구... 잘 왔-다... 이-제 안전...",
+                "친-구! 안-녀엉...! 어때...?",
+                "듄 찾았다... 좋-은 친-구!...",
                 "안-녕!... 친-구... 다-가-와...",
-                "새 친-구?.. 듄은 기-뻐..."
+                "새로-운 친-구?.. 듄 기-쁘다..."
             ],
             "tradermeetbad": [
                 "으르르... 사-람...",
-                "으으으으... 안-녕... 사-람...",
-                "으르르... 친-구... 맛없-어 보여...",
+                "으으으으... 안-녀엉... 사-람...",
+                "으르르... 친-구... 맛없-어 보인다...",
                 "으르르... 나-쁜 사-람!.. 으르르...",
                 "그르르... 나빠!... 친-구 아냐...",
-                "듄은 싫-어... 이 친-구!..."
+                "듄 싫-다... 이 친-구!..."
             ],
             "traderwakegreet": [
-                "친-구... 낮잠에서 깨...",
-                "이제 그-만 자... 안-녕..! 깨어나...",
+                "친-구... 낮잠에서 깨라...",
+                "이제 그-마안 자... 안-녀엉..! 일어나라...",
                 "일어났다... 좋-은 아침...",
                 "깨어나... 친-구...",
                 "일-어나... 친구...",
-                "친구... 잠들었-다... 깨어나... 듄 인사한다!"
+                "친구... 잠들었-다... 깨-앴다... 듄 인사한다!"
             ],
             "tradergiveitem": [
-                "듄-이 가-져갈게.",
-                "물-건 받-아..!",
-                "듀-듄, 이거 가-져간다..!",
+                "듄 가-져간다.",
+                "그-거 받-는다..!",
+                "듄 그-거 가-져간다..!",
                 "고-마워... 친-구...",
-                "듀-듄... 필-요해...",
+                "듀-운... 필-요해...",
                 "조-아... 고-마워...",
-                "친-구가 준-다... 조-아..."
+                "친-구 준-다... 조-아..."
             ],
             "tradergiveitemrefuse": [
-                "더 안 가-져!",
+                "더 안 가-진다!",
                 "충-분해...",
-                "친-구.. 안.. 받-아.. 충-분해...",
-                "듀-듄... 더 안 가-져!",
-                "안 돼! 듀-듄은 충-분해..."
+                "친-구.. 안.. 받-는다.. 충-분하다...",
+                "듄 더-어... 안 가-진다!",
+                "싫-다! 듄... 충-분하다..."
             ],
             "traderbite": [
                 "좋다... 마-앗있다. 친-구 더 좋다!",
-                "그래... 듄-의 저-녁... 고-맙다...",
+                "그래... 듀-운 저-녁... 고-맙다...",
                 "흠흠... 고-맙다... 맛-있다... 아무-거나 집-어라..!",
                 "잘 먹-었다... 친-구 좋다...",
-                "듄은 친-구의 맛-이 좋다...",
+                "듄 친-구의 맛... 좋-다아...",
                 "좋-은 친-구... 잘 먹-었다..."
             ],
             "traderbuy": [
-                "물-건 가져-라. 친-구 자-격 있다!",
+                "이-거 가져-라. 친-구 자-격 있다!",
                 "물-건 받-아라! 보-답으로...",
                 "듄 선-물 돌-려준다! 친-구 가-져라...",
-                "듄-이 준-다...",
+                "듀-운 준-다...",
                 "듄... 갚-아... 준-다...",
-                "친-구가 하나... 주-면... ... 듄-도 하나 준-다...",
-                "너... 가-져! 친-구 좋-아..."
+                "친-구 하나... 주면... ... 듄 하나 준-다...",
+                "너... 가-져라! 친-구 좋-다..."
             ],
             "traderbuyfail": [
                 "으르르!",
                 "시러! 그으르르...",
-                "싫어! 네 거 내-놔!",
-                "으르르... 듄-도 물-건 필-요-해!",
-                "듄 선-물 아-냐... 지-금 줘!... 으르르...",
-                "친-구가 먼-저 줘..."
+                "싫-다! 네 물-건 줘라!",
+                "으르르... 듀-운도 물-건 필-요-해!",
+                "듀-운 선-물 아-니다... 지-금 줘!... 으르르...",
+                "친-구 먼-저 준다..."
             ],
             "traderbuyfailmaxvalue": [
-                "충분-히 줬-어! 이-제 가!",
-                "듄 너무 많-이 준다... 너무 많아... 친-구 그만...",
+                "충-분히 줬-다! 이-제 가!",
+                "듄 많-이 준다... 너무 많이... 친-구 그만...",
                 "듄 안 준다... 큰 거...",
-                "그르르... 듄-이 큰 거 가-질 거야! 그르르르...",
-                "듄 안 줘-어... 듄-이 더... 필-요해..."
+                "그르르... 듀-운 커-다란 거 가진다! 그르르르...",
+                "듄 안 준-다... 듄 더... 필-요해..."
             ],
             "traderthreatensuccess": [
-                "그럴 필-요 없어... 가져가... 나-쁘다...",
-                "듄 싸-움 안 해... 가-져가고 떠나... 그르르...",
-                "친-구 대-단한... 사냥꾼! 듄... 무서워... 너-가 가져가...",
-                "듄 더 약-해... 듄 포-기... 가-져가고 떠-나...",
+                "그럴 필-요 없-다... 가져가라... 나-빠...",
+                "듄 싸-움 안 한다... 가-지고 떠나... 그르르...",
+                "친-구 대-단한.. 사냥꾼! 듄... 무섭다... 친-구 가져가...",
+                "듄 더 약-하다... 듄 포-기한다... 가-지고 떠-나...",
                 "듄 아-프게 하지 마... 물-건 가져가... 떠-나...",
-                "듄 못된 친-구가 물건 가져가게 해준-다... 하지만 듄은 친-구 싫어..."
+                "듄 나쁜 친-구 물건 가져가게 해-준다... 하지만 듄 친-구 싫다..."
             ],
             "traderwarning": [
                 "저리-가! 아니면 깨문-다! 당장!",
                 "으으으... 먹잇-감이 맞을 짓 한다...",
                 "크르르! 저-리... 가...",
                 "가... 버려! 멀-리...",
-                "듄 친-구 싫어!",
+                "듄 친-구 싫다!",
                 "듄 친-구 안 들여 보내!... 나가!...",
                 "듄 친-구 나가-줘!... 당-장!..."
             ],
@@ -6087,69 +6105,69 @@
                 "크르르르! 그르르르! 끄아아악!",
                 "그르르아아악!",
                 "으으으르르르르르!",
-                "친-구는 후-회할-꺼다!",
+                "친-구 한 거 후-회한다!",
                 "으르르러러!...",
                 "으르러라! 듄 시-러!",
-                "으으르르... 이-제 친-구 아-냐!",
+                "으으르르... 이-제 친-구 아-니다!",
                 "듄 나-쁜 친-구 시-러! 크으으!",
-                "듄... 적... 찾-았-다! 괴-물!"
+                "듄... 찾-았-다... 적!... 괴-물!"
             ],
             "traderhugsuccess": [
                 "친-구 왜 만-져...",
                 "친-구 뭐-하-는 거-야..?",
                 "으으으..? 친-구 왜 만-져..?",
-                "왜 만-져..? 듄 모-르겠-어...",
-                "어... 그릉... 듄은 모르-겠어... 듄 허-락해...",
+                "왜 만-져..? 듀-운 모-르겠다...",
+                "어... 그릉... 듀-운 모-르겠다... 듄 허-락한다...",
                 "친-구... 왜?... 알았어...",
-                "듄은 몰라... 왜 친-구... 친-구가 그럴 수...",
+                "듄 모른다... 왜 친-구... 친-구가 이-럴 수...",
                 "듄과 친-구가 가-까워?... 뭐-야..."
             ],
             "traderhugfail": [
                 "으르렁! 저리 가! 그르릉...",
-                "으으으! 안 돼! 저-리 가!",
-                "안 돼! 듄은 안 허-락해...",
-                "듄은 친-구가 가-까이 오는 거 싫-어...",
+                "으으으! 싫-다! 저-리 가!",
+                "시러! 듄 허-락 안-한다...",
+                "듄 친-구 가-까이 오는 거 싫-다...",
                 "으르렁! 안 돼! 으으으...",
-                "친-구는 다-가-오지 마! 으르렁... 듄은 싫-어..."
+                "친-구 오-지-마! 그르르... 듄 싫-다..."
             ],
             "traderseegun": [
-                "친구-가 든 게... 뭐-지..? 그-만해!",
-                "듄-은 쾅-쾅 막대기... 불-편해...",
-                "아-안 돼... 듄-은 무서-워... 시끄러운 막대...",
-                "친-구... 듄-은 네가 무-서워... 시끄-러운 막대-기...",
-                "친구 왜... 고통-물건... 들-고 있어...?",
+                "친-구 든 거... 뭐-야..? 그-만해!",
+                "듀-운 쾅-쾅 막대기... 불-편하다...",
+                "시-싫다... 듀-운 무-섭다... 시끄러운 막대...",
+                "친-구... 듀-운 친-구 무-섭다... 시-끄러운 막대-기...",
+                "친-구 왜... 아-픈 물건... 들-고 있어...?",
                 "듄... 바-로 아픈 것... 무-서-워...",
                 "왜 친-구 찰칵-쾅... 들-고 있어... 듄... 시러...",
-                "듄 피-미-지?... 무서워... 아-픔... 안 받-아...",
+                "듄 피-미-지?... 무섭다... 아-픔... 안 받-아...",
                 "싸-움에 꼼-수... 듄... 초-옹... 시러..."
             ],
             "tradermeetimpairedspeech": [
                 "듄 이-해 안-돼... 말 더 잘-해! 친-구 말 나-빠...",
                 "친-구 무-슨 말 해..? 목소리 웅-얼-웅-얼...",
                 "듄 말 나-빠... 친-구 말 나-빠... 나빠 나빠!...",
-                "듄 말 힘-들어... 친-구 말... 나-빠...",
-                "듄 이-해 안-돼... 너...",
-                "듄 친-구 말 잘 안-들-려!"
+                "듄 말 힘-들다... 친-구 말... 나-빠...",
+                "듄 이-해 안-된다... 너...",
+                "듄 친-구 말 잘 안-들-린다!"
             ],
             "traderseehurt": [
-                "친-구 아파... 으으으윽... 고치는 거... 가져가... 공짜...",
+                "친-구 아프다... 으으으윽... 고치는 거... 가져가라... 공짜...",
                 "왜 아파?.. 듄이... 생-명 물건... 줄게... 공짜...",
                 "친-구 부-상... 듄이 도움 물건... 줄게... 공짜...",
                 "이- 친-구 모-옴 나빠... 듄이 고치는 거... 선물할게...",
-                "친-구 아파... 듄이 도움... 선물해..."
+                "친-구 아파... 듄 도움... 선물한다..."
             ],
             "traderlightbreak": [
-                "으으으으윽! 친-구가 왜 훔쳐! 가버려! 그르르르으... 나빠..!",
-                "으르렁! 못 됐어! 나-가!",
+                "으으으으윽! 친-구 왜 훔쳐! 저-리 가! 그르르르으... 나빠..!",
+                "으르렁! 나-쁘다! 나-가!",
                 "나빠! 으르르... 친-구 나빠... 나빠! 떠-나!",
-                "듄 안 보여! 나쁜 친-구! 저리 가... 저-리!",
-                "친-구가 훔쳐! 친-구 아냐..."
+                "듄 안 보인다! 나쁜 친-구! 저리 가... 저-리!",
+                "친-구 훔친-다! 친-구 아냐..."
             ],
             "tradermove": [
                 "듄... 비킨-다..."
             ],
             "tradermovefail": [
-                "듄-은 지금 자리 좋-아..."
+                "듀-운 지금 자리 좋-다..."
             ],
             "vomitresponse": [
                 "친-구 입... 에서... 뱉어었... 몸 아-파?"
@@ -6158,15 +6176,15 @@
                 "듀-운 피 냄새 맡-아아... 친-구 몸... 맛이있-어어?"
             ],
             "hungryresponse": [
-                "듀-운 마자... 듄 같이 배고파!",
+                "듀-운 이해한-다... 듀-운도 배고-프다!",
                 "웅우웅웅... 듀-운 먹는 거-어 꼭 해!"
             ],
             "thirstyresponse": [
-                "듀-운 바닥 물 마셔어... 기분 조-아... 친구 마셔?",
+                "듀-운 바닥 물 마신다... 기분 조-아... 친구 마셔?",
                 "우으-우... 물... 냠-냐미 할래애?"
             ],
             "sadresponse": [
-                "치인-구 왜? 기분 이상해애...?"
+                "치인-구 기분 나빠...? 왜-애?"
             ],
             "depressedresponse": [
                 "친구-우우우 얼굴 나쁜 색... 와-아! 듀-우운 같이이 안자!"
@@ -6175,22 +6193,22 @@
                 "치-인구 왜 다쳐? 친-구 나빠?"
             ],
             "braindamagedresponse": [
-                "듀-운 맞다 생각해.",
+                "듀-운 맞다 생각한다.",
                 ".........?"
             ],
             "hotresponse": [
-                "듄- 안 더워어! 듀-운 뜨거우거 조아..."
+                "듀-운 안 더워어! 듀-운 뜨거우거 조아..."
             ],
             "coldresponse": [
                 "듀-운 추운 거 무셔어... 방 따듯해-애! 친-구우 듄 같이 있어..."
             ],
             "bleedingresponse": [
                 "치-인구 다쳐어. 친-구 도와!",
-                "친-구 피 냄새. 듄-듄 조아."
+                "친-구 피 냄새 나. 듀-운 조아."
             ],
             "painresponse": [
                 "친-구 아파..?",
-                "듀-운 이해-한다... 듄-도 아-픔 느낀다! 친-구 괜찮아?"
+                "듀-운 이해-한다... 듀-운도 아-픔 느낀다! 친-구 괜찮아?"
             ],
             "dirtyresponse": [
                 "더-럽다가 뭐야?"
@@ -6893,7 +6911,7 @@
             "난 종일 기다려줄 수 있어.",
             "세상이 멈췄다. 조용하네.",
             "다리를 쭉 펴주도록 해.",
-            "내게 시간은 충분히 있어. 네게는 해당하지 않겠지만.",
+            "나는 시간이 넉넉하지. 너도 그렇다고는 말 못 하겠지만.",
             "영원히 갇힘.",
             "저기? 이거 켜져 있는 거 맞아?",
             "내가 무슨 말 할지 보려고 계속 시간을 일시 정지하고 있는 거야?",
