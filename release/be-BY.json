@@ -3961,175 +3961,175 @@
                 "Нхх... Ну чаму... Чаму? Гэта ж быў адзін з нас..."
             ],
             "tradeemeet": [
-                "Hey!",
-                "Hello?",
-                "Oh! Hello!",
-                "Hm?",
-                "Finally, someone...",
-                "...Hello?",
-                "Hay!",
-                "Hello!"
+                "Гэй!",
+                "Вітанкі?",
+                "О! Вітанкі!",
+                "Хм?",
+                "Нарэшце хоць нехта...",
+                "...Ало?",
+                "Гэй!",
+                "Вітаю!"
             ],
             "tradermeetnormal": [
-                "Hey!",
-                "Hello!",
-                "Oh! Someone finally came over...",
-                "Oh! Heya.",
-                "Hey! Glad to see someone alive.",
-                "Hey, buddy.",
-                "Welcome!"
+                "Гэй!",
+                "Вітаю!",
+                "О! Нарэшце хоць нехта завітаў...",
+                "О! Здароў.",
+                "Гэй! Прыемна бачыць кагосьці жывога.",
+                "Вітанкі, прыяцель.",
+                "Сардэчна запрашаю!"
             ],
             "tradermeetgood": [
-                "Ah! Hi!!",
-                "Hello! How are ya?",
-                "Aah! Hello!! Hi!"
+                "А! Вітанкі!!",
+                "Вітанкі! Як маешся?",
+                "А! Гэй!! Вітаю!"
             ],
             "tradermeetbad": [
-                "Hheeyy...I dislike your presence..?",
-                "H... Hello... Uhh...",
-                "...Hey.",
-                "...Hm. Hello."
+                "Гг-э-э-эй...Мне не вельмі падабаецца твая прысутнасць..?",
+                "В... Вітанкі... Э-э-э...",
+                "...Вітаю.",
+                "...Гм. Вітаю."
             ],
             "traderhugsuccess": [
-                "Awww... Thank you.",
-                "Ahhh... Thank you, buddy.",
-                "Mmmh... Aww, thanks!",
-                "Ah! Mmhh... Thank you...",
-                "Aw! You're so nice!",
-                "...Thank you, I needed that."
+                "О-о-о... Дзякуй.",
+                "Ааах... Дзякуй, прыяцеле.",
+                "Ммм... Вой, дзякуй!",
+                "А! М-м... Дзякуй...",
+                "Вой! Ты такі прыемны!",
+                "...Дзякуй, мне гэтага не хапала."
             ],
             "traderhugfail": [
-                "AHHH! Don't touch me out of nowhere...",
-                "Hey! No touchy.",
-                "Aghh! Hey! No touchies!",
-                "I'll pass...",
-                "No thanks.",
-                "Wh- Hey! Get your paws off of me.",
-                "Hey! Don't touch me! I don't trust you."
+                "А-А-А-А! Не чапай мяне так раптоўна...",
+                "Гэй! Няма чаго мяне чапаць.",
+                "Агхх! Гэй! Не чапай!",
+                "Я пас...",
+                "Не, дзякуй.",
+                "Шт- Гэй! Прыбяры ад мяне свае лапы.",
+                "Гэй! Не чапай мяне! Я табе не давяраю."
             ],
             "traderhagglesuccess": [
-                "...Okay!",
-                "Mmmmhmmm... Got it.",
-                "I'll think about it.",
-                "I'll consider...",
-                "Y-yeah... Sure...",
-                "Makes sense to me!",
-                "Uh huh.",
-                "Hmm... Okay."
+                "...Добра!",
+                "М-м-м... Зразумела.",
+                "Я падумаю над гэтым.",
+                "Я падумаю...",
+                "Т-так... Добра...",
+                "Па-мойму, справядліва!",
+                "Ага.",
+                "Хм... Добра."
             ],
             "traderhagglefail": [
-                "You didn't sound very convincing there.",
-                "...No, thanks.",
-                "Nuh uh.",
-                "Not interested.",
-                "What? Why would I do that..?",
-                "Meeehhh... Another time.",
-                "Meh.",
-                "...Nhh...",
-                "...Ugh. Sorry."
+                "Ты гучыш не надта пераканаўча.",
+                "...Не, дзякуй.",
+                "Не-а.",
+                "Не цікавіць.",
+                "Што? Навошта мне гэта..?",
+                "Мэ-э-э-э... Іншым разам.",
+                "Ну такое.",
+                "...Нхх...",
+                "...Ух. Прабач."
             ],
             "traderdepressed": [
-                "...Uh... ...Are you okay? You look a little... Disgruntled...?",
-                "...No greetings or anything...? Wh... Why are you looking at me like that...",
-                "...? ...Um...  ...Hello..? ...You there..?",
-                "...You look terrified. Are you okay? Hello...?",
-                "Hey! How are yooouuuu......you don't look so well there, buddy... Uhm...",
-                "Hey! ...What's with that piercing look? Uhm..."
+                "...Э-э... ...З табой усё ў парадку? Выглядаеш крыху... Незадаволеным...?",
+                "...Нават не паздароўкаешся...? Ч... Чаго ты так на мяне глядзіш...",
+                "...? ...Э-э...  ...Агу..? ...Ты тут..?",
+                "...Ты выглядаеш напалоханым. Усё ў парадку? Агу...?",
+                "Гэй! Як маееешсяяяя...... ты выглядаеш не вельмі добра, сябруку... Э-э-э...",
+                "Гэй! ...Ты чаго так у мяне ўтаропіўся? Э-э..."
             ],
             "tradergiveitem": [
-                "Thanks!",
-                "Adding that to the count.",
-                "Thank you!",
-                "I'll be needing that.",
-                "Aye! Thanks!",
-                "Good!"
+                "Дзякуй!",
+                "Дадам гэта да ліку.",
+                "Дзякуй!",
+                "Мне гэта спатрэбіцца.",
+                "Так! Дзякуй!",
+                "Добра!"
             ],
             "tradergiveitemrefuse": [
-                "Alright... That's enough for today, my bag's all full.",
-                "Hey, enough gifts! I don't want to give out all my stock to you."
+                "Добра... На сёння хопіць, мая сумка ўжо поўная.",
+                "Гэй, досыць падарункаў! Не хачу аддаваць табе ўвесь свой асартымент."
             ],
             "traderbuy": [
-                "Here you are. Cheers!",
-                "Alright! Here's your pick. Good luck out there.",
-                "Have this. Thank ya, mate.",
-                "Here, have this.",
-                "Pleasure doing business with you, haha.",
-                "There."
+                "Вось, калі ласка. Будзь здаровы!",
+                "Добра! Вось твой выбар. Поспехаў табе.",
+                "Трымай. Дзякуй, прыяцеле.",
+                "Вось, забірай.",
+                "Прыемна мець з табой справу, ха-ха.",
+                "Вось."
             ],
             "traderbuyfail": [
-                "Gimmie a few more things.",
-                "I'm not going first.",
-                "Hand over a few more things first.",
-                "Pay first!"
+                "Дай мне яшчэ чагосьці.",
+                "Не збіраюся аддаваць рэчы першым.",
+                "Спачатку аддай яшчэ чагосьці.",
+                "Спачатку заплаці!"
             ],
             "traderbuyfailmaxvalue": [
-                "Sorry, that's all I'm willing to trade for now.",
-                "Out of stock! Sorry! You've bought so much already..."
+                "Прабач, гэта ўсё, што я гатовы абмяняць на гэты час.",
+                "У мяне ўсё! Прабач! Ты і так ўжо столькі ўсяго купіў..."
             ],
             "traderwarning": [
-                "Leave.",
-                "Leave. Now.",
-                "Out! Get out!",
-                "Leave this pod.",
-                "I don't like you being here. Leave.",
-                "Leave!",
-                "Out.",
-                "Get out of here!",
-                "Get lost.",
-                "Fuck off!",
-                "Fuck off."
+                "Ідзі адсюль.",
+                "Выйдзі. Зараз жа.",
+                "Вон! Ідзі адсюль!",
+                "Пакінь гэтую капсулу.",
+                "Ты мне не падабаешся. Сыходзь.",
+                "Выйдзі!",
+                "Прэч.",
+                "Забірайся адсюль!",
+                "Гуляй сабе.",
+                "З'ябіся адсюль!",
+                "З'ябіся."
             ],
             "tradercombat": [
-                "I'm done with your shit.",
-                "Fuck OFF!",
-                "I'M DONE WITH YOU!",
-                "FUCK YOU!",
-                "OUT! GET OUT! NOW! OUT!",
-                "GET OUT!"
+                "Мне надакучыла твая трызня.",
+                "АД'ЯБІСЯ!",
+                "ТЫ ЗАЯБАЎ!",
+                "ПАЙШОЎ НАХУЙ!",
+                "ВОН! ЗАБІРАЙСЯ! ЗАРАЗ ЖА! ПРЭЧ!",
+                "ЗАБІРАЙСЯ!"
             ],
             "traderthreatensuccess": [
-                "Okay, okay, jeez... Take whatever, just don't hurt me...",
-                "Asshole... Fine. Go ahead. Please leave after.",
-                "Nggh... Fuck you... Take what you want and leave!",
-                "Please don't hurt me! Take something and... Please leave...",
-                "...Okay. Take something and do not come back. Spare the threats."
+                "Добра, добра, божа... Бяры, што хочаш, толькі мяне не чапай...",
+                "Казёл... Добра. Забірай. Толькі, прашу, пасля гэтага ўхадзі.",
+                "Ннгх... Пайшоў ты... Бяры, што хочаш, і сыходзь!",
+                "Калі ласка, не чапай мяне! Бяры, што хочаш і... Калі ласка, ідзі...",
+                "...Добра. Бяры, што хочаш, і не вяртайся. Не пагражай мне."
             ],
             "traderlightbreak": [
-                "Dude, what the fuck? Why would you do that? Fuck off.",
-                "...Did you really think I would not see that. You fucker. Get out!",
-                "Hey! What the hell! I needed that! Get the fuck out!",
-                "Ahh! You THIEF! Get the hell out!",
-                "Dude. Okay... Okay then. Okay... I... Uh... Please leave."
+                "Гэй, якога чорта? Навошта ты гэта зрабіў? Пайшоў ты.",
+                "...Ты сапраўды думаў, што я гэтага не заўважу. Вот гаўняк. Забірайся!",
+                "Гэй! Якога д'ябла! Мне гэта было патрэбна! Прастуй адсюль!",
+                "Ах ты ЗЛОДЗЕЙ! Забірайся адсюль!",
+                "Чал. Добра... Добра. Добра... Я... Э-э... Калі ласка, сыдзі."
             ],
             "traderwakegreet": [
-                "Good mornin'.",
-                "Hi! You're up now.",
-                "Morning, sleepyhead.",
-                "How didya rest?",
-                "Hope you slept well.",
-                "Wakey wakey!"
+                "Добрай раніцы.",
+                "Вітаю! Ты ўжо прачнуўся.",
+                "Добрай раніцы, соня.",
+                "І як спалася?",
+                "Спадзяюся, ты добра выспаўся.",
+                "Прачынайся!"
             ],
             "traderseegun": [
-                "...Woah there! Put that gun away, man... Anyway.",
-                "Hey! What's with the gun? Put that away, please. ...So.",
-                "I hope you're not using that gun, haha.",
-                "Ey, I don't have a gun, so put yours away, bud."
+                "...Вой, пачакай! Прыбяры ствол, чал... Так вось.",
+                "Гэй! Гэта што за стрэльба? Прыбяры яе, калі ласка. ...Так.",
+                "Спадзяюся, ты не збіраешся выкарыстоўваць гэтую пушку, ха-ха.",
+                "Эй, у мяне няма зброі, так што і сваю прыбяры, сябар."
             ],
             "tradermeetimpairedspeech": [
-                "...Huh? What? Is there something in your mouth? I can't understand you...",
-                "Mmmff mff mmmmfff mhfff! That's what you sound like.",
-                "I get that this is a bad scenario we're in, but you can at least put in some effort into speaking clearly..."
+                "...Га? Што? У цябе нешта ў роце? Я цябе не разумею...",
+                "Мммфф мфф ммммффф мхффф! Вось як ты гучыш.",
+                "Я разумею, што наша сітуацыя кепская, але ты мог бы хоць пастарацца гаварыць крыху выразней..."
             ],
             "traderseehurt": [
-                "Since you're hurt, I'll let ya grab a bandage for free if you can find one around here...",
-                "Aww, you're hurt. If you can find a bandage on me, you can take it! I don't remember if I have one...",
-                "Ohh, you don't seem to be doing well... Tell ya what, you can grab a bandage for free if you see one."
+                "Паколькі ты паранены, я дазволю табе ўзяць бінт бясплатна, калі знойдзеш яго тут...",
+                "Вой, ды ты паранены. Можаш узяць у мяне бінт, калі знойдзеш! Неяк не памятаю, ці быў у мяне такі...",
+                "Вой, здаецца, табе не вельмі добра... Вось што, можаш узяць бінт бясплатна, калі ўбачыш адзін."
             ],
             "tradermove": [
-                "Oh, sorry. Here."
+                "Ой, прабач. Вось."
             ],
             "tradermovefail": [
-                "Huh? Why? What are you trying to do..? I don't trust you."
+                "А? І навошта? Што ты спрабуеш зрабіць..? Я табе не давяраю."
             ],
             "swingresponse": [
                 "ПРАБАЧ!",
