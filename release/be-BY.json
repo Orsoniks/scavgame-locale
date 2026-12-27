@@ -4293,56 +4293,56 @@
                 "Ў ПЕКЛА ВАС!!!!"
             ],
             "vomitresponse": [
-                "Uuuhmm... You good..?"
+                "Э-э-э-эм-м... Ты ў парадку..?"
             ],
             "vomitbloodresponse": [
-                "Ack! Did you just... Oh... Hey, you know you just... Threw up blood, right?"
+                "Фу! Ты зараз... Оў... Гэй, ты ж ведаеш, што толькі што... Вырваў крывёю, так?"
             ],
             "hungryresponse": [
-                "There's a bunch of food out there, you know...",
-                "Well, I could give you food in exchange for something..?"
+                "Ведаеш, там, вонкі, шмат ежы...",
+                "Ну, я мог бы даць табе ежы ў абмен на нешта..?"
             ],
             "thirstyresponse": [
-                "I'd wager you can find some water out...",
-                "Last I heard you can only go for three \"days\" without water, haha..."
+                "Іду ў заклад, вонкі можна знасці крыху вады...",
+                "Наколькі я ведаю, без вады можна пратрымацца толькі тры «дні», ха-ха..."
             ],
             "sadresponse": [
-                "Hey, it's okay... You're still alive and kicking, right..."
+                "Гэй, усё добра... Ты ж яшчэ жывы і здаровы, хіба не..."
             ],
             "depressedresponse": [
-                "...Calm down, please... It'll be fine..."
+                "...Супакойся, калі ласка... Усё будзе добра..."
             ],
             "selfharmresponse": [
-                "...W-why... Did you..."
+                "...Н-навошта... Ты так..."
             ],
             "braindamagedresponse": [
-                "...You don't sound... Very well.",
-                "...What?"
+                "...Ты гучыш... Не вельмі добра.,",
+                "...Што?"
             ],
             "hotresponse": [
-                "Turn the heat down, then."
+                "Тады выключы ацяпленне."
             ],
             "coldresponse": [
-                "You know, we do have a heater here..."
+                "Ведаеш, у нас тут такі ёсць абагравальнік..."
             ],
             "bleedingresponse": [
-                "It... Does look bad... But, I... I'm sure you can fix it...",
-                "H-hey, calm down. You'll be okay."
+                "Гэта... Выглядае дрэнна... Але я... Я ўпэўнены, што ты зможаш гэта выправіць...",
+                "Г-гэй, супакойся. Усё будзе добра."
             ],
             "painresponse": [
-                "Are you okay..? Why do you hurt?",
-                "Did you step on something?"
+                "Ты ў парадку..? Чаму табе балюча?",
+                "Ты на нешта наступіў?"
             ],
             "dirtyresponse": [
-                "...We have a shower, you know. Or... Just, go swim in the pools out and about..."
+                "...У нас ёсць душ, ведаеш. Або... Проста пайдзі паплавай у вадаёмах непадалёк..."
             ],
             "encumberedresponse": [
-                "Wouldn't hurt to leave some of your stuff with me.",
-                "I'll take good care of your things!"
+                "Не зашкодзіла б пакінуць нешта з тваіх рэчаў мне.",
+                "Я добра паклапачуся пра твае рэчы!"
             ],
             "dyingresponse": [
-                "Crap... Uh... I never learned how to resuscitate others...",
-                "I... Uh... I hope you'll be alright..."
+                "Чорт... Э-э... Я ніколі не вучыўся рэанімаваць іншых...",
+                "Я... Э-э... Спадзяюся, з табой усё будзе добра..."
             ]
         },
         {
