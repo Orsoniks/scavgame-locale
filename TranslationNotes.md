@@ -4,6 +4,7 @@ This document contains extra notes about some of the texts present in the Englis
 
 - [General notes](#general-notes)
   - [Translation style](#translation-style)
+  - [Forcing Unifont](#forcing-unifont)
   - [Survivor notes](#survivor-notes)
 - [Notes on specific texts](#notes-on-specific-texts)
   - [Main](#main)
@@ -34,6 +35,19 @@ Some other things to keep in mind while translating:
 - UI elements may refer to either the player, or the playable character, as many strings contain references to meta actions (e.g. pressing keyboard buttons) that only the player can perform. If you're looking to treat texts differently depending on the addressee (e.g. formal/informal grammar), keep that distinction in mind.
 - If possible, liquid containers should be named and described in a way that informs the player of its original contents *without* implying that those are still present in the container. Most liquids may get substituted with others throughout gameplay.
   - For example, `chocolatemilkdsc` mentions `A large plastic bottle that holds up to a liter of liquid.`. During gameplay, the player may choose to drain the bottle and fill it with water, in which case the UI will show that it is filled with clean water instead of chocolate milk. Due to this, translating the description in a way that implies it is still filled with chocolate milk wouldn't be advisable.
+
+### Forcing unifont
+
+[Unifont](https://www.unifoundry.com/unifont/index.html) is a simple font with wide Unicode coverage, meant to provide general support for most locales. The game uses it by default as the fallback font for rendering glyphs that are not supported by the main fonts. This is most relevant for languages that do not use the latin or cyrrilic scripts, with fonts like the sawian handwritings.
+
+With `"forceUnifont": true` in your locale file, you can tell the game to also use it as the main font for some specific texts, meaning that all of the text will be rendered using the same style. This may be desirable for some locales which encounter inconsistencies in style when both the fallback and the main font are used together in the same text.
+
+This option affects the following texts:
+- Scrollable texts, like the start lore note, survivor notes, PDAs, etc.
+- Talk text for Experiments, Milkys, Dunes, Scientists and the tutorial
+- The display text for the Rangefinder, Terrain scanner and Electronic watch
+
+If you want to use this option, you should evaluate the text before and after toggling it on, to see what is the best choice for your specific locale.
 
 ### Survivor notes
 
